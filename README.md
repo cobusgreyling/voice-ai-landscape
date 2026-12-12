@@ -9,7 +9,7 @@ Static market maps go stale the week they are published. This repo turns two of 
 3. **Ranks** everyone with a transparent, configurable score built from press momentum, funding, open-source traction, analyst consensus and product evidence.
 4. **Reports** what changed: new entrants, rank movers, fresh funding, and which segments are hot and open versus hot and crowded.
 
-**Interactive map:** `docs/index.html` (enable GitHub Pages on `main` / `/docs`, or open the file locally). Full tables: [`LANDSCAPE.md`](LANDSCAPE.md). Latest change report: [`reports/LATEST.md`](reports/LATEST.md). Raw data: [`data/exports/companies.csv`](data/exports/companies.csv).
+**Interactive map:** [cobusgreyling.github.io/voice-ai-landscape](https://cobusgreyling.github.io/voice-ai-landscape/) (served from `/docs` once GitHub Pages is enabled; or just open `docs/index.html` locally). Full tables: [`LANDSCAPE.md`](LANDSCAPE.md). Latest change report: [`reports/LATEST.md`](reports/LATEST.md). Raw data: [`data/exports/companies.csv`](data/exports/companies.csv).
 
 <!-- landscape:stats:start -->
 **195 companies** across **29 segments** · 21 flagged hot by analysts · 23 on both source maps · 14 auto-discovered · 40 candidates on the watchlist · $5.2B of funding detected in 24 months · last updated **2026-12-12**
