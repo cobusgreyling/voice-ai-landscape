@@ -49,6 +49,7 @@ tiers:
 segments:
   heat_news_weight: 0.6
   heat_funding_weight: 0.4
+  min_hot_heat: 20          # a segment must clear this absolute heat (0-100) as well as the median to be called hot
 
 # ---- discovery -------------------------------------------------------------------------------------------------
 discovery:
@@ -73,7 +74,7 @@ discovery:
     - "AI receptionist startup raises"
     - "AI phone calls startup emerges from stealth"
     - "speech AI startup funding round"
-  promote_confidence: 0.80        # auto-promote at or above this confidence
+  promote_confidence: 0.70        # auto-promote at or above this confidence
   promote_requires_website: true
   min_keep_confidence: 0.40       # below this a candidate is dropped from the queue
   stale_days: 150                 # candidates unseen for this long are pruned

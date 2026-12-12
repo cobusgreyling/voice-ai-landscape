@@ -1,0 +1,1866 @@
+# Tracked companies: the human-curated source of truth.
+# Edit freely or use `python -m landscape add`. Discovery appends auto-promoted players with `auto: true`.
+# Fields: id, name, website, kind (bigtech|modellab|incumbent|scaleup|startup|oss), segments, github (org),
+#         products, aliases, match (strings a headline must contain to count as this company), hot, maps, note.
+- id: 11x
+  name: 11x
+  website: https://11x.ai
+  kind: startup
+  segments: [sales-enablement]
+  match: [11x]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: 3clogic
+  name: 3CLogic
+  website: https://3clogic.com
+  kind: incumbent
+  segments: [contact-centre-incumbents]
+  match: [3CLogic]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: abridge
+  name: Abridge
+  website: https://abridge.com
+  kind: scaleup
+  segments: [ambient-documentation]
+  match: [Abridge]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: ada
+  name: Ada
+  website: https://ada.cx
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  aliases: [Ada Support]
+  match: [Ada Support, Ada CX, Ada.cx]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+  note: Reported merging with Dialpad per SuperBryn map.
+- id: air
+  name: Air
+  website: https://air.ai
+  kind: startup
+  segments: [sales-enablement]
+  aliases: [Air AI]
+  match: [Air AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: alpharun
+  name: Alpharun
+  website: https://alpharun.com
+  kind: startup
+  segments: [recruiting-screening]
+  match: [Alpharun]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: alta
+  name: Alta
+  website: https://altahq.com
+  kind: startup
+  segments: [sales-enablement]
+  aliases: [AltaHQ]
+  match: [Alta AI, AltaHQ]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: amazon
+  name: Amazon
+  website: https://aws.amazon.com
+  kind: bigtech
+  segments: [speech-to-speech, contact-centre-incumbents]
+  products: [Nova Sonic, Amazon Connect]
+  aliases: [Amazon Web Services, AWS]
+  match: [Amazon Connect, Nova Sonic, Amazon Nova]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: ambience
+  name: Ambience
+  website: https://ambiencehealthcare.com
+  kind: scaleup
+  segments: [ambient-documentation]
+  aliases: [Ambience Healthcare]
+  match: [Ambience Healthcare]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: anthropic
+  name: Anthropic
+  website: https://anthropic.com
+  kind: modellab
+  segments: [reasoning-models]
+  github: anthropics
+  match: [Anthropic]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: antimattr
+  name: antimattr
+  website: https://www.antimattr.one/project-mnemosyne
+  kind: startup
+  segments: [horizontal-voice-agents]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (yc): voice-first hardware interface for human-agent interaction'
+- id: apriora
+  name: Apriora
+  website: https://apriora.ai
+  kind: startup
+  segments: [recruiting-screening]
+  match: [Apriora]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: arini
+  name: Arini
+  website: https://arini.ai
+  kind: startup
+  segments: [healthcare-front-office]
+  match: [Arini]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: artera
+  name: Artera
+  website: https://artera.io
+  kind: scaleup
+  segments: [healthcare-front-office]
+  match: [Artera]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: artisan
+  name: Artisan
+  website: https://artisan.co
+  kind: startup
+  segments: [sales-enablement]
+  aliases: [Artisan AI]
+  match: [Artisan AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: asapp
+  name: ASAPP
+  website: https://asapp.com
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  match: [ASAPP]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: assemblyai
+  name: AssemblyAI
+  website: https://assemblyai.com
+  kind: scaleup
+  segments: [speech-recognition]
+  github: AssemblyAI
+  match: [AssemblyAI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: assort-health
+  name: Assort Health
+  website: https://assorthealth.com
+  kind: scaleup
+  segments: [healthcare-front-office]
+  match: [Assort Health]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: assured
+  name: Assured
+  website: https://www.assured.com
+  kind: startup
+  segments: [insurance]
+  match: [Assured Insurance, Assured AI, Assured]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: aurelian
+  name: Aurelian
+  website: https://aurelian.ai
+  kind: startup
+  segments: [government-emergency]
+  aliases: [Aurelian AI]
+  match: [Aurelian AI, Aurelian]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: avoca
+  name: Avoca
+  website: https://avoca.ai
+  kind: startup
+  segments: [home-services]
+  match: [Avoca]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: backbase
+  name: Backbase
+  website: https://backbase.com
+  kind: scaleup
+  segments: [banking-credit-unions]
+  match: [Backbase, Kasisto]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+  note: Kasisto is shown as part of Backbase on the SuperBryn map.
+- id: bandwidth
+  name: Bandwidth
+  website: https://bandwidth.com
+  kind: incumbent
+  segments: [telephony-transport]
+  github: Bandwidth
+  match: [Bandwidth Inc, Bandwidth CPaaS, Bandwidth.com]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: bland
+  name: Bland
+  website: https://bland.ai
+  kind: startup
+  segments: [orchestration-runtime]
+  aliases: [Bland AI]
+  match: [Bland AI, Bland.ai, Bland]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: boost-ai
+  name: boost.ai
+  website: https://boost.ai
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  match: [boost.ai]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+  note: Automation Anywhere acquisition per SuperBryn map.
+- id: brisvox
+  name: Brisvox
+  website: https://brisvox.com
+  kind: startup
+  segments: [horizontal-voice-agents]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (launch-hn): a Rust engine for real-time voice agents, phone and browser'
+- id: brooke-ai
+  name: Brooke.ai
+  website: https://brooke.ai
+  kind: startup
+  segments: [auto-dealerships]
+  match: [Brooke.ai, Brooke AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Site now brands as 'Better Car People'.
+- id: callhippo
+  name: CallHippo
+  website: https://callhippo.com
+  kind: scaleup
+  segments: [sales-enablement]
+  match: [CallHippo]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: canary-technologies
+  name: Canary Technologies
+  website: https://canarytechnologies.com
+  kind: scaleup
+  segments: [legal-hospitality]
+  match: [Canary Technologies]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: carecycle
+  name: careCycle
+  kind: startup
+  segments: [patient-outreach]
+  match: [careCycle]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: cartesia
+  name: Cartesia
+  website: https://cartesia.ai
+  kind: startup
+  segments: [text-to-speech]
+  github: cartesia-ai
+  match: [Cartesia]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: caseflood-ai
+  name: Caseflood.ai
+  website: https://caseflood.ai
+  kind: startup
+  segments: [legal-hospitality]
+  match: [Caseflood.ai, Caseflood]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: cekura
+  name: Cekura
+  website: https://cekura.ai
+  kind: startup
+  segments: [evaluation-observability]
+  match: [Cekura]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: cisco-webex
+  name: Cisco Webex
+  website: https://webex.com
+  kind: bigtech
+  segments: [contact-centre-incumbents]
+  aliases: [Webex]
+  match: [Webex, Cisco Webex]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: clarion
+  name: Clarion
+  kind: startup
+  segments: [healthcare-front-office]
+  match: [Clarion AI, Clarion Health, Clarion]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: code-four
+  name: Code Four
+  kind: startup
+  segments: [government-emergency]
+  match: [Code Four]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: cohere
+  name: Cohere
+  website: https://cohere.com
+  kind: modellab
+  segments: [reasoning-models]
+  github: cohere-ai
+  match: [Cohere]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: collectwise
+  name: CollectWise
+  website: https://collectwise.com
+  kind: startup
+  segments: [financial-collections]
+  match: [CollectWise]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: colleen-ai
+  name: Colleen.ai
+  website: https://colleen.ai
+  kind: startup
+  segments: [real-estate]
+  match: [Colleen.ai, Colleen AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Site now redirects to Entrata (Entrata and Colleen.ai both appear on the Dealroom map).
+- id: commbox
+  name: Commbox
+  website: https://commbox.io
+  kind: startup
+  segments: [enterprise-customer-service]
+  match: [Commbox]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: consio
+  name: Consio
+  website: https://consio.ai
+  kind: startup
+  segments: [retail-ecommerce]
+  match: [Consio]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: content-guru
+  name: Content Guru
+  website: https://contentguru.com
+  kind: incumbent
+  segments: [contact-centre-incumbents]
+  match: [Content Guru]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: corti
+  name: Corti
+  website: https://corti.ai
+  kind: scaleup
+  segments: [ambient-documentation]
+  github: corticph
+  match: [Corti]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: coval
+  name: Coval
+  website: https://coval.dev
+  kind: startup
+  segments: [evaluation-observability]
+  github: coval-ai
+  match: [Coval]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: cresta
+  name: Cresta
+  website: https://cresta.com
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  match: [Cresta]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: cyara
+  name: Cyara
+  website: https://cyara.com
+  kind: scaleup
+  segments: [evaluation-observability]
+  match: [Cyara]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: d3x
+  name: D3x
+  kind: startup
+  segments: [legal-hospitality]
+  match: [D3x]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: dealer-pam
+  name: Dealer PAM
+  kind: startup
+  segments: [auto-dealerships]
+  match: [Dealer PAM]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: decagon
+  name: Decagon
+  website: https://decagon.ai
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  match: [Decagon]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: deepgram
+  name: Deepgram
+  website: https://deepgram.com
+  kind: scaleup
+  segments: [text-to-speech, speech-recognition]
+  github: deepgram
+  products: [Aura]
+  match: [Deepgram]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: deepmark
+  name: DeepMark
+  website: https://www.deepmark.me
+  kind: startup
+  segments: [horizontal-voice-agents]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (yc): Caller ID for Voice AI'
+- id: delfino-ai
+  name: Delfino AI
+  website: https://delfino.ai
+  kind: startup
+  segments: [healthcare-revenue-cycle]
+  aliases: [Delfino]
+  match: [Delfino AI, Delfino]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: dextr-ai
+  name: Dextr AI
+  kind: startup
+  segments: [legal-hospitality]
+  match: [Dextr AI, Dextr]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: dialpad
+  name: Dialpad
+  website: https://dialpad.com
+  kind: incumbent
+  segments: [contact-centre-incumbents]
+  match: [Dialpad]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: dialzara
+  name: Dialzara
+  website: https://dialzara.com
+  kind: startup
+  segments: [home-services]
+  match: [Dialzara]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: digitalgenius
+  name: DigitalGenius
+  website: https://digitalgenius.com
+  kind: startup
+  segments: [retail-ecommerce]
+  match: [DigitalGenius]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: dispatchai
+  name: DispatchAI
+  kind: startup
+  segments: [government-emergency]
+  match: [DispatchAI, Dispatch AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: domu
+  name: Domu
+  website: https://domu.ai
+  kind: startup
+  segments: [financial-collections]
+  aliases: [Domu AI]
+  match: [Domu AI, Domu]
+  hot: true
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: elbic
+  name: Elbic
+  website: https://elbic.com
+  kind: startup
+  segments: [horizontal-voice-agents]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (funding, news): YC-backed Elbic raises $3M to keep AI phone calls off US servers'
+- id: elevenlabs
+  name: ElevenLabs
+  website: https://elevenlabs.io
+  kind: scaleup
+  segments: [text-to-speech, speech-recognition, enterprise-customer-service]
+  github: elevenlabs
+  match: [ElevenLabs, Eleven Labs]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: elise-ai
+  name: Elise AI
+  website: https://eliseai.com
+  kind: scaleup
+  segments: [real-estate]
+  aliases: [EliseAI]
+  match: [EliseAI, Elise AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: eltropy
+  name: Eltropy
+  website: https://eltropy.com
+  kind: scaleup
+  segments: [banking-credit-unions]
+  match: [Eltropy]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: entrata
+  name: Entrata
+  website: https://entrata.com
+  kind: incumbent
+  segments: [real-estate]
+  match: [Entrata]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: five9
+  name: Five9
+  website: https://five9.com
+  kind: incumbent
+  segments: [contact-centre-incumbents]
+  products: [Level AI]
+  match: [Five9]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: fleetworks
+  name: FleetWorks
+  website: https://fleetworks.ai
+  kind: startup
+  segments: [logistics-fleet]
+  match: [FleetWorks]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: flip
+  name: Flip
+  kind: startup
+  segments: [enterprise-customer-service]
+  match: [Flip AI]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: floatbot
+  name: Floatbot
+  website: https://floatbot.ai
+  kind: startup
+  segments: [financial-collections, enterprise-customer-service]
+  match: [Floatbot]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: further-ai
+  name: Further AI
+  website: https://furtherai.com
+  kind: startup
+  segments: [insurance]
+  match: [Further AI]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: fuse
+  name: Fuse
+  kind: startup
+  segments: [healthcare-revenue-cycle]
+  match: [Fuse AI, Fuse Health]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: genesys
+  name: Genesys
+  website: https://genesys.com
+  kind: incumbent
+  segments: [contact-centre-incumbents]
+  match: [Genesys]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: gladly
+  name: Gladly
+  website: https://gladly.com
+  kind: scaleup
+  segments: [retail-ecommerce]
+  match: [Gladly AI, Gladly]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: glia
+  name: Glia
+  website: https://glia.com
+  kind: scaleup
+  segments: [banking-credit-unions]
+  match: [Glia]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: gnani-ai
+  name: Gnani.ai
+  website: https://gnani.ai
+  kind: startup
+  segments: [india]
+  match: [Gnani.ai, Gnani]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: goodcall
+  name: Goodcall
+  website: https://goodcall.com
+  kind: startup
+  segments: [home-services]
+  match: [Goodcall]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: google
+  name: Google
+  website: https://cloud.google.com
+  kind: bigtech
+  segments: [speech-to-speech, reasoning-models, contact-centre-incumbents]
+  products: [Gemini Live, CCAI, Google Cloud]
+  match: [Google Cloud, Gemini Live, Google CCAI]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: hamming
+  name: Hamming
+  website: https://hamming.ai
+  kind: startup
+  segments: [evaluation-observability]
+  aliases: [Hamming AI]
+  match: [Hamming AI, Hamming]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: happyrobot
+  name: HappyRobot
+  website: https://happyrobot.ai
+  kind: scaleup
+  segments: [logistics-fleet]
+  match: [HappyRobot]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: haptik
+  name: Haptik
+  website: https://haptik.ai
+  kind: scaleup
+  segments: [india]
+  match: [Haptik]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: hellopatient
+  name: HelloPatient
+  website: https://hellopatient.com
+  kind: startup
+  segments: [healthcare-front-office]
+  match: [HelloPatient]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: heymilo
+  name: HeyMilo
+  website: https://heymilo.ai
+  kind: startup
+  segments: [recruiting-screening]
+  match: [HeyMilo]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: hippocratic-ai
+  name: Hippocratic AI
+  website: https://hippocraticai.com
+  kind: scaleup
+  segments: [patient-outreach]
+  match: [Hippocratic AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: host-ai
+  name: Host.AI
+  website: https://host.ai
+  kind: startup
+  segments: [legal-hospitality]
+  match: [Host.AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: housewhisperer
+  name: HouseWhisperer
+  kind: startup
+  segments: [real-estate]
+  match: [HouseWhisperer]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: hts
+  name: HTS
+  website: https://hopper.com
+  kind: scaleup
+  segments: [legal-hospitality]
+  aliases: [Hopper]
+  match: [HTS Hopper, Hopper HTS, Hopper]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+  note: '''HTS (Hopper)'' on the SuperBryn map.'
+- id: hyper
+  name: Hyper
+  kind: startup
+  segments: [government-emergency]
+  match: [Hyper AI, Hyper 911]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: hyro
+  name: Hyro
+  website: https://hyro.ai
+  kind: scaleup
+  segments: [healthcare-front-office]
+  match: [Hyro]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: infer
+  name: Infer
+  kind: startup
+  segments: [insurance]
+  match: [Infer AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: infinitus
+  name: Infinitus
+  website: https://infinitus.ai
+  kind: scaleup
+  segments: [healthcare-revenue-cycle]
+  match: [Infinitus]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: insured-io
+  name: Insured.io
+  website: https://insured.io
+  kind: startup
+  segments: [insurance]
+  match: [Insured.io]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: intercom
+  name: Intercom
+  website: https://intercom.com
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  products: [Fin]
+  match: [Intercom Fin, Intercom]
+  hot: false
+  maps: [maintainers]
+  added: '2026-12-12'
+  note: 'Added by maintainers: ''Fin'' on the SuperBryn map is most commonly Intercom''s agent.'
+- id: interface-ai
+  name: Interface.ai
+  website: https://interface.ai
+  kind: startup
+  segments: [banking-credit-unions]
+  match: [Interface.ai]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: inworld
+  name: Inworld
+  website: https://inworld.ai
+  kind: startup
+  segments: [text-to-speech]
+  github: inworld-ai
+  aliases: [Inworld AI]
+  match: [Inworld AI, Inworld]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: kea
+  name: Kea
+  website: https://kea.ai
+  kind: startup
+  segments: [restaurants-qsr]
+  aliases: [Kea AI]
+  match: [Kea AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: kore-ai
+  name: Kore.ai
+  website: https://kore.ai
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  github: Koredotcom
+  match: [Kore.ai]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: krisp
+  name: Krisp
+  website: https://krisp.ai
+  kind: scaleup
+  segments: [audio-turn-detection]
+  match: [Krisp]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: kustomer
+  name: Kustomer
+  website: https://kustomer.com
+  kind: scaleup
+  segments: [retail-ecommerce]
+  aliases: [Küstomer]
+  match: [Kustomer, Küstomer]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: kyutai
+  name: Kyutai
+  website: https://kyutai.org
+  kind: oss
+  segments: [speech-to-speech]
+  github: kyutai-labs
+  products: [Moshi]
+  match: [Kyutai, Moshi]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: legal27
+  name: Legal27
+  website: https://legal27.com
+  kind: startup
+  segments: [legal-hospitality]
+  match: [Legal27]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: liberate
+  name: Liberate
+  website: https://liberate.ai
+  kind: startup
+  segments: [insurance]
+  aliases: [Liberate AI]
+  match: [Liberate AI]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: livekit
+  name: LiveKit
+  website: https://livekit.io
+  kind: scaleup
+  segments: [orchestration-runtime, audio-turn-detection]
+  github: livekit
+  products: [LiveKit Agents]
+  match: [LiveKit]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: loadpartner
+  name: LoadPartner
+  kind: startup
+  segments: [logistics-fleet]
+  match: [LoadPartner]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: loman-ai
+  name: Loman.ai
+  website: https://loman.ai
+  kind: startup
+  segments: [restaurants-qsr, legal-hospitality]
+  match: [Loman.ai, Loman AI]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: marr-labs
+  name: Marr Labs
+  website: https://marrlabs.com
+  kind: startup
+  segments: [financial-collections]
+  match: [Marr Labs]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: maxim-ai
+  name: Maxim AI
+  website: https://getmaxim.ai
+  kind: startup
+  segments: [evaluation-observability]
+  github: maximhq
+  match: [Maxim AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: medicarevox
+  name: MedicareVox
+  kind: startup
+  segments: [insurance]
+  match: [MedicareVox]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: meta
+  name: Meta
+  website: https://about.meta.com
+  kind: bigtech
+  segments: [reasoning-models]
+  match: [Meta AI, Meta]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: micro1
+  name: micro1
+  website: https://micro1.ai
+  kind: startup
+  segments: [recruiting-screening]
+  match: [micro1]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: microsoft
+  name: Microsoft
+  website: https://microsoft.com
+  kind: bigtech
+  segments: [contact-centre-incumbents]
+  products: [Azure Speech, Dynamics 365 Contact Center]
+  match: [Microsoft]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: mistral-ai
+  name: Mistral AI
+  website: https://mistral.ai
+  kind: modellab
+  segments: [reasoning-models]
+  github: mistralai
+  aliases: [Mistral]
+  match: [Mistral AI, Mistral]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: modulate
+  name: Modulate
+  website: https://modulate.ai
+  kind: startup
+  segments: [horizontal-voice-agents]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (funding): Voice AI startup Modulate raises $25M to bring audio-native models to more developers'
+- id: nabla
+  name: Nabla
+  website: https://nabla.com
+  kind: scaleup
+  segments: [ambient-documentation]
+  github: nabla-health
+  match: [Nabla]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: netic-ai
+  name: Netic AI
+  website: https://netic.ai
+  kind: startup
+  segments: [home-services]
+  aliases: [Netic]
+  match: [Netic AI, Netic]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: nice
+  name: NiCE
+  website: https://nice.com
+  kind: incumbent
+  segments: [contact-centre-incumbents]
+  products: [CXone, Cognigy]
+  aliases: [NICE, Cognigy]
+  match: [NICE CXone, NiCE Cognigy, Cognigy, NiCE, NICE]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: notable
+  name: Notable
+  website: https://notablehealth.com
+  kind: scaleup
+  segments: [healthcare-front-office]
+  aliases: [Notable Health]
+  match: [Notable Health]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: numa
+  name: Numa
+  website: https://numa.com
+  kind: startup
+  segments: [auto-dealerships]
+  match: [Numa AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: nvidia
+  name: NVIDIA
+  website: https://nvidia.com
+  kind: bigtech
+  segments: [speech-recognition]
+  products: [Parakeet, Riva]
+  match: [NVIDIA]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: observe-ai
+  name: Observe.AI
+  website: https://observe.ai
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  match: [Observe.AI]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: ofone
+  name: OfOne
+  website: https://www.ofone.ai
+  kind: startup
+  segments: [restaurants-qsr]
+  match: [OfOne]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: omi
+  name: OMI
+  kind: startup
+  segments: [patient-outreach]
+  match: [OMI AI, OMI Health]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: omilia
+  name: Omilia
+  website: https://omilia.com
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  match: [Omilia]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: openai
+  name: OpenAI
+  website: https://openai.com
+  kind: modellab
+  segments: [speech-to-speech, reasoning-models, speech-recognition]
+  github: openai
+  products: [Agents SDK, Realtime API]
+  match: [OpenAI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: outbound-ai
+  name: Outbound AI
+  website: https://www.outboundai.com
+  kind: startup
+  segments: [healthcare-revenue-cycle]
+  match: [Outbound AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: parloa
+  name: Parloa
+  website: https://parloa.com
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  match: [Parloa]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: pear
+  name: Pear
+  kind: startup
+  segments: [patient-outreach]
+  match: [Pear AI, Pear Health]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: picovoice
+  name: Picovoice
+  website: https://picovoice.ai
+  kind: startup
+  segments: [audio-turn-detection]
+  github: Picovoice
+  match: [Picovoice]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: pipecat
+  name: Pipecat
+  website: https://pipecat.ai
+  kind: oss
+  segments: [orchestration-runtime, audio-turn-detection]
+  github: pipecat-ai
+  match: [Pipecat]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Open-source framework maintained by Daily.
+- id: play-ai
+  name: Play.AI
+  kind: startup
+  segments: [text-to-speech]
+  aliases: [PlayAI, PlayHT]
+  match: [PlayAI, Play.ai, PlayHT]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: play.ai no longer resolves in Dec 2026; kept because it is on the Dealroom map.
+- id: plivo
+  name: Plivo
+  website: https://plivo.com
+  kind: scaleup
+  segments: [telephony-transport]
+  github: plivo
+  match: [Plivo]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: polyai
+  name: PolyAI
+  website: https://poly.ai
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  match: [PolyAI]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: posh
+  name: Posh
+  website: https://posh.ai
+  kind: startup
+  segments: [banking-credit-unions]
+  aliases: [Posh AI]
+  match: [Posh AI]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: prepared
+  name: Prepared
+  website: https://prepared911.com
+  kind: startup
+  segments: [government-emergency]
+  aliases: [Prepared 911]
+  match: [Prepared 911, Prepared Inc]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: prodigal
+  name: Prodigal
+  website: https://prodigaltech.com
+  kind: startup
+  segments: [financial-collections]
+  match: [Prodigal]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: qualifi
+  name: Qualifi
+  kind: startup
+  segments: [recruiting-screening]
+  match: [Qualifi]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: rategain
+  name: RateGain
+  website: https://rategain.com
+  kind: incumbent
+  segments: [legal-hospitality]
+  match: [RateGain]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: raven
+  name: Raven
+  website: https://ravenphone.com
+  kind: startup
+  segments: [horizontal-voice-agents]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (yc): AI phone built around agents'
+- id: regal
+  name: Regal
+  website: https://regal.ai
+  kind: startup
+  segments: [enterprise-customer-service]
+  aliases: [Regal.io]
+  match: [Regal.ai, Regal AI]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: replicant
+  name: Replicant
+  website: https://replicant.com
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  match: [Replicant]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: reservations
+  name: Reservations
+  kind: startup
+  segments: [legal-hospitality]
+  match: [Reservations.com]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: retell-ai
+  name: Retell AI
+  website: https://retellai.com
+  kind: startup
+  segments: [orchestration-runtime]
+  github: RetellAI
+  aliases: [Retell]
+  match: [Retell AI, Retell]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: rezora-io
+  name: Rezora IO
+  website: https://rezora.io/
+  kind: startup
+  segments: [home-services]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (yc): Shopify for AI voice agents: home services live in 10 minutes'
+- id: rime
+  name: Rime
+  website: https://rime.ai
+  kind: startup
+  segments: [text-to-speech]
+  github: rimelabs
+  aliases: [Rime AI]
+  match: [Rime AI, Rime Labs, Rime]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: ringcentral
+  name: RingCentral
+  website: https://ringcentral.com
+  kind: incumbent
+  segments: [contact-centre-incumbents]
+  match: [RingCentral]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: ringg-ai
+  name: Ringg AI
+  website: https://ringg.ai
+  kind: startup
+  segments: [enterprise-customer-service]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (funding): Voice AI startup Ringg AI raises $10 million as an extension to Series A round'
+- id: roark
+  name: Roark
+  website: https://roark.ai
+  kind: startup
+  segments: [evaluation-observability]
+  match: [Roark]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: rosie
+  name: Rosie
+  website: https://heyrosie.com
+  kind: startup
+  segments: [home-services]
+  aliases: [Rosie AI]
+  match: [Rosie AI]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: salesforce
+  name: Salesforce
+  website: https://salesforce.com
+  kind: bigtech
+  segments: [contact-centre-incumbents]
+  match: [Salesforce]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+  note: Labelled 'Fin' on the SuperBryn map; Cresta deal reported as pending.
+- id: salient
+  name: Salient
+  website: https://salient.com
+  kind: startup
+  segments: [financial-collections]
+  aliases: [Salient AI]
+  match: [Salient AI]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: sameday-ai
+  name: Sameday AI
+  website: https://sameday.ai
+  kind: startup
+  segments: [home-services]
+  aliases: [Sameday]
+  match: [Sameday AI, Sameday]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: sandra
+  name: Sandra
+  kind: startup
+  segments: [auto-dealerships]
+  match: [Sandra AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: sela
+  name: Sela
+  website: https://sela.io
+  kind: startup
+  segments: [horizontal-voice-agents]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (funding): Sela Raises $21M for Voice AI Agents That Originate $1B+ in Mortgage Loans Monthly'
+- id: servicenow
+  name: ServiceNow
+  website: https://www.servicenow.com
+  kind: incumbent
+  segments: [contact-centre-incumbents]
+  match: [ServiceNow]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: sesame
+  name: Sesame
+  website: https://sesame.com
+  kind: startup
+  segments: [speech-to-speech]
+  github: SesameAILabs
+  match: [Sesame AI, Sesame]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: sierra
+  name: Sierra
+  website: https://sierra.ai
+  kind: scaleup
+  segments: [enterprise-customer-service]
+  aliases: [Sierra AI]
+  match: [Sierra AI, Sierra]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: signalwire
+  name: SignalWire
+  website: https://signalwire.com
+  kind: scaleup
+  segments: [telephony-transport]
+  github: signalwire
+  match: [SignalWire]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: silero
+  name: Silero
+  website: https://silero.ai
+  kind: oss
+  segments: [audio-turn-detection]
+  github: snakers4
+  products: [Silero VAD]
+  match: [Silero VAD, Silero]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: simbie-ai
+  name: Simbie AI
+  website: https://simbie.ai
+  kind: startup
+  segments: [healthcare-front-office]
+  aliases: [Simbie]
+  match: [Simbie AI, Simbie]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: skit-ai
+  name: Skit.ai
+  website: https://skit.ai
+  kind: startup
+  segments: [financial-collections, india]
+  aliases: [Skit]
+  match: [Skit.ai, Skit AI]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: slang-ai
+  name: Slang.ai
+  website: https://slang.ai
+  kind: startup
+  segments: [restaurants-qsr]
+  match: [Slang.ai, Slang AI]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: sonant-ai
+  name: Sonant AI
+  website: https://sonant.ai
+  kind: startup
+  segments: [insurance]
+  aliases: [Sonant]
+  match: [Sonant AI, Sonant]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: soundhound-ai
+  name: SoundHound AI
+  website: https://soundhound.com
+  kind: incumbent
+  segments: [enterprise-customer-service]
+  aliases: [SoundHound]
+  match: [SoundHound AI, SoundHound]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: speechmatics
+  name: Speechmatics
+  website: https://speechmatics.com
+  kind: scaleup
+  segments: [speech-recognition]
+  github: speechmatics
+  match: [Speechmatics]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: speko
+  name: Speko
+  website: https://speko.com
+  kind: startup
+  segments: [orchestration-runtime]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (launch-hn, yc): Complete Voice AI Platform'
+- id: spinsci
+  name: SpinSci
+  website: https://spinsci.com
+  kind: scaleup
+  segments: [healthcare-front-office]
+  match: [SpinSci]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: sprinklr
+  name: Sprinklr
+  website: https://sprinklr.com
+  kind: incumbent
+  segments: [contact-centre-incumbents]
+  match: [Sprinklr]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: squadstack
+  name: SquadStack
+  website: https://squadstack.com
+  kind: startup
+  segments: [india]
+  match: [SquadStack]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: stella-automotive
+  name: Stella Automotive
+  kind: startup
+  segments: [auto-dealerships]
+  match: [Stella Automotive]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: strada
+  name: Strada
+  kind: startup
+  segments: [insurance]
+  match: [Strada AI, Strada]
+  hot: true
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: strideq
+  name: StrideQ
+  kind: startup
+  segments: [restaurants-qsr]
+  match: [StrideQ]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: suki
+  name: Suki
+  website: https://suki.ai
+  kind: scaleup
+  segments: [ambient-documentation]
+  aliases: [Suki AI]
+  match: [Suki AI, Suki]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: superdial
+  name: SuperDial
+  website: https://superdial.com
+  kind: startup
+  segments: [healthcare-revenue-cycle]
+  match: [SuperDial]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: synq3
+  name: SYNQ3
+  website: https://synq3.com
+  kind: startup
+  segments: [restaurants-qsr]
+  match: [SYNQ3]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: synthflow
+  name: Synthflow
+  website: https://synthflow.ai
+  kind: startup
+  segments: [orchestration-runtime]
+  match: [Synthflow]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: talkdesk
+  name: Talkdesk
+  website: https://talkdesk.com
+  kind: incumbent
+  segments: [contact-centre-incumbents]
+  match: [Talkdesk]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: talking-computers
+  name: Talking Computers
+  website: https://talkingcomputers.ai
+  kind: startup
+  segments: [horizontal-voice-agents]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (yc): Real-time interaction models for voice agents'
+- id: telnyx
+  name: Telnyx
+  website: https://telnyx.com
+  kind: scaleup
+  segments: [telephony-transport]
+  github: team-telnyx
+  match: [Telnyx]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: tennr
+  name: Tennr
+  website: https://tennr.com
+  kind: startup
+  segments: [healthcare-revenue-cycle]
+  match: [Tennr]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: terrakotta
+  name: Terrakotta
+  website: https://terrakotta.ai
+  kind: startup
+  segments: [real-estate]
+  match: [Terrakotta]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: toma
+  name: Toma
+  kind: startup
+  segments: [auto-dealerships]
+  match: [Toma AI]
+  hot: true
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: tuner
+  name: Tuner
+  website: https://usetuner.ai
+  kind: startup
+  segments: [horizontal-voice-agents]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (funding): Tuner raises $1.5 million in a pre-seed funding round to develop the reliability
+    of voice agents'
+- id: twilio
+  name: Twilio
+  website: https://twilio.com
+  kind: incumbent
+  segments: [telephony-transport]
+  github: twilio
+  match: [Twilio]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: upfirst
+  name: Upfirst
+  website: https://upfirst.ai
+  kind: startup
+  segments: [real-estate, legal-hospitality]
+  match: [Upfirst]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: vapi
+  name: Vapi
+  website: https://vapi.ai
+  kind: scaleup
+  segments: [orchestration-runtime]
+  github: VapiAI
+  match: [Vapi]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: veritus
+  name: Veritus
+  kind: startup
+  segments: [financial-collections]
+  match: [Veritus]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: verloop-io
+  name: Verloop.io
+  website: https://verloop.io
+  kind: startup
+  segments: [india]
+  match: [Verloop.io, Verloop]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: vogent
+  name: Vogent
+  website: https://vogent.ai
+  kind: startup
+  segments: [sales-enablement]
+  match: [Vogent]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: vonage
+  name: Vonage
+  website: https://vonage.com
+  kind: incumbent
+  segments: [telephony-transport]
+  github: Vonage
+  match: [Vonage]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+- id: wayfaster
+  name: Wayfaster
+  kind: startup
+  segments: [recruiting-screening]
+  match: [Wayfaster]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: Website unconfirmed; add via PR.
+- id: wispr
+  name: Wispr
+  website: https://wispr.ai
+  kind: startup
+  segments: [speech-recognition]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (funding): Voice AI startup Wispr bags $280 million led by Menlo Ventures at $2 billion
+    valuation'
+- id: xai
+  name: xAI
+  website: https://x.ai
+  kind: modellab
+  segments: [speech-to-speech]
+  github: xai-org
+  products: [Grok Voice]
+  match: [xAI, Grok Voice]
+  hot: false
+  maps: [dealroom-2026]
+  added: '2026-12-12'
+  note: x.ai now presents under a new corporate brand; Grok Voice is the product on the map.
+- id: yellow-ai
+  name: Yellow.ai
+  website: https://yellow.ai
+  kind: scaleup
+  segments: [india, enterprise-customer-service]
+  match: [Yellow.ai]
+  hot: false
+  maps: [dealroom-2026, superbryn-2026-12]
+  added: '2026-12-12'
+- id: yuma-ai
+  name: Yuma.ai
+  website: https://yuma.ai
+  kind: startup
+  segments: [retail-ecommerce]
+  match: [Yuma.ai, Yuma AI]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: zendesk
+  name: Zendesk
+  website: https://zendesk.com
+  kind: incumbent
+  segments: [contact-centre-incumbents]
+  match: [Zendesk]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: zeus
+  name: Zeus
+  website: https://thunderphone.com/blog/introducing-zeus
+  kind: startup
+  segments: [horizontal-voice-agents]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-12'
+  note: 'Auto-discovered (launch-hn): Claude Code for AI voice agents'
+- id: zoom
+  name: Zoom
+  website: https://zoom.com
+  kind: incumbent
+  segments: [contact-centre-incumbents]
+  match: [Zoom Contact Center, Zoom Virtual Agent, Zoom]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'
+- id: zowie
+  name: Zowie
+  website: https://zowie.ai
+  kind: startup
+  segments: [enterprise-customer-service]
+  match: [Zowie]
+  hot: false
+  maps: [superbryn-2026-12]
+  added: '2026-12-12'

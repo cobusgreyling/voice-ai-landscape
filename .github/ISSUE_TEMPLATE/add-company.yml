@@ -1,0 +1,21 @@
+name: Add or correct a company
+description: A missing player, wrong segment, wrong website or bad match
+labels: [data]
+body:
+  - type: input
+    id: name
+    attributes: {label: Company name}
+    validations: {required: true}
+  - type: input
+    id: website
+    attributes: {label: Website}
+  - type: input
+    id: segment
+    attributes:
+      label: Segment id
+      description: See data/taxonomy.yaml (for example home-services, text-to-speech)
+  - type: textarea
+    id: why
+    attributes:
+      label: Evidence
+      description: Link to a launch post, funding announcement, or product page.

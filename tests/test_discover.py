@@ -53,3 +53,10 @@ def test_run_dedupes_tracked_and_promotes_strong_candidates():
 def test_rejected_names_never_return():
     res = discover.run(CFG, TRACKED, [], [{"name": "NewCo"}], promote=True, offline_raw=[_hit("NewCo")])
     assert res["promoted"] == [] and res["candidates"] == []
+
+
+def test_product_suffix_names_resolve_to_tracked_company():
+    r = Registry(TRACKED)
+    assert r.find("Vapi Labs") == "vapi"
+    assert r.find("Vapi (formerly Foo)") == "vapi"
+    assert r.find("Va") is None

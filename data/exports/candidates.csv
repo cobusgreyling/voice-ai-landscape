@@ -1,0 +1,41 @@
+name,confidence,segment,signals,website,first_seen,last_seen,description
+rapidaai,0.67,horizontal-voice-agents,github,https://rapida.ai,2026-12-12,2026-12-12,"Rapida is an open-source, end-to-end voice AI orchestration platform for building real-time conversational voice agents with audio streaming, STT, TTS, VAD, multi-channel integration, agent state management, and observability."
+Navana.ai,0.69,india,funding,https://navana.ai,2026-12-12,2026-12-12,Navana.ai raises Rs 40 crore in Series A led by Ronnie Screwvala to scale Voice AI for BFSI
+fluxions-ai,0.67,text-to-speech,github,https://fluxions.ai/blog/vui-launch,2026-12-12,2026-12-12,"Vui Nano — a small, context-aware text-to-speech model trained on real conversations. 219M active params (305M total), Apache 2.0, voice cloning, streaming, runs on CPU (dependency-free C build). Ships with a full real-time voice assistant: WebRTC, ASR, local LLM, OpenAI Realtime API compatible."
+izwi-ai,0.67,text-to-speech,github,https://docs.izwiai.com/,2026-12-12,2026-12-12,"Voice AI that runs on your own machine: speech-to-text, text-to-speech, voice cloning, diarization, and voice chat behind an OpenAI-compatible API. Desktop app, web UI, CLI, or self-hosted server."
+Guava,0.65,horizontal-voice-agents,funding,,2026-12-12,2026-12-12,Guava Raises $12.5M Seed Round Led by Acrew Capital to Scale Enterprise Voice AI
+Blynt,0.69,horizontal-voice-agents,funding,https://blynt.ai,2026-12-12,2026-12-12,Blynt raises €5.54 million with backing from Arthur Mensch to help companies build their own voice AI models
+bolna-ai,0.61,horizontal-voice-agents,github,https://www.bolna.ai,2026-12-12,2026-12-12,Conversational voice AI agents
+Presto,0.69,horizontal-voice-agents,funding,https://presto.com,2026-12-12,2026-12-12,Presto Raises $10 Million to Accelerate Voice AI Leadership
+Karta AI,0.69,orchestration-runtime,funding,https://getkarta.ai,2026-12-12,2026-12-12,Karta AI Raises $3 Million Seed Round Led by PeerCapital and Cedar Hill Capital to Scale Inbound Voice AI for BFSI
+Button Computer,0.69,horizontal-voice-agents,yc,https://buttoncomputer.com,2026-12-12,2026-12-12,The tiny computer built for voice AI.
+Hunar.AI,0.69,horizontal-voice-agents,funding,https://hunar.ai,2026-12-12,2026-12-12,Hunar.AI raises Rs 40 Cr in funding to expand conversational AI across frontline workforce operations
+Open,0.49,horizontal-voice-agents,launch-hn,,2026-12-12,2026-12-12,source simulation testing infra for voice agents
+Tellia,0.69,horizontal-voice-agents,funding,https://tellia.com,2026-12-12,2026-12-12,French AgTech startup Tellia raises €4.3 million to scale voice-enabled data capture
+GetStream,0.56,horizontal-voice-agents,github,https://getstream.io/agents/,2026-12-12,2026-12-12,"Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI."
+KrosAI,0.69,horizontal-voice-agents,funding,https://krosai.com,2026-12-12,2026-12-12,KrosAI Raises USD 135 K To Expand AI Voice Infrastructure Across Africa
+Deepslate,0.65,orchestration-runtime,funding,,2026-12-12,2026-12-12,Deepslate raises $8.8M seed to build a speech-to-speech AI model in Europe
+zavora-ai,0.57,horizontal-voice-agents,github,https://adk-rust.com/,2026-12-12,2026-12-12,"Rust Agent Development Kit (ADK-Rust): Build AI agents in Rust with modular components for models, tools, memory, realtime voice, and more. ADK-Rust is a flexible framework for developing AI agents with simplicity and power. Model-agnostic, deployment-agnostic, optimized for frontier AI models. Includes support for real-time voice agents."
+Hellobot,0.69,horizontal-voice-agents,funding,https://hellobot.com,2026-12-12,2026-12-12,"Hellobot raises $1.3M, moves HQ to Wrocław to scale voice AI"
+dograh-hq,0.57,orchestration-runtime,github,https://app.dograh.com,2026-12-12,2026-12-12,"Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support."
+miuda-ai,0.56,telephony-transport,github,https://miuda.ai/?ref=active-call,2026-12-12,2026-12-12,A SIP/WebRTC voice agent
+Wippi,0.69,horizontal-voice-agents,funding,https://wippi.com,2026-12-12,2026-12-12,Wippi raises $1.2M to build screen-free voice AI for children
+Samora AI,0.65,horizontal-voice-agents,yc,https://samora.ai/,2026-12-12,2026-12-12,Multilingual voice agents that outperform humans
+allgpt-co,0.46,horizontal-voice-agents,github,https://quickvoice.co,2026-12-12,2026-12-12,"Open-source, self-hostable platform for building and operating AI phone agents."
+Jamb AI,0.6,horizontal-voice-agents,launch-hn,,2026-12-12,2026-12-12,Voice Agents for Group Calls
+Sparrow,0.49,audio-turn-detection,launch-hn,https://sparrow2.tavuslabs.org/,2026-12-12,2026-12-12,2 – Noise cancellation isn't designed for conversational AI
+Murf AI,0.45,,funding;news,,2026-12-12,2026-12-12,"Murf AI launches Falcon 2, takes aim at OpenAI, ElevenLabs with lower-cost voice model"
+streamcoreai,0.52,text-to-speech,github,https://www.streamcore.ai,2026-12-12,2026-12-12,"Open-source realtime voice agent server in Go with WebRTC (WHIP), barge-in, streaming STT/LLM/TTS pipelines, plugin system, multi-language SDKs, SIP telephony, ESP32 support & fully local mode."
+Fusion,0.49,horizontal-voice-agents,launch-hn,,2026-12-12,2026-12-12,"runtime – self-hosted voice agents, STT+LLM+TTS in one process"
+Indic,0.49,audio-turn-detection,launch-hn,,2026-12-12,2026-12-12,Turn-Detector – open-weights end-of-turn model for voice agents
+Hybrid,0.49,horizontal-voice-agents,launch-hn,,2026-12-12,2026-12-12,voice-agent – on-device and cloud fallback voice agent for iOS
+Talk to Claude,0.49,horizontal-voice-agents,launch-hn,,2026-12-12,2026-12-12,"voice agent designs, plans, builds across all projects"
+BLR,0.5,horizontal-voice-agents,news,,2026-12-12,2026-12-12,BLR startup launches BiancaLabs - no-code AI voice agent that talks like humans & deploys in minutes
+Jarvis Live,0.49,horizontal-voice-agents,launch-hn,,2026-12-12,2026-12-12,open-source voice agent that runs on your own computer
+Memoe,0.49,horizontal-voice-agents,launch-hn,,2026-12-12,2026-12-12,Open-source Mac voice agent that lives in the notch
+Macvoice,0.49,horizontal-voice-agents,launch-hn,,2026-12-12,2026-12-12,"A local voice agent for Mac in 1.4 GB, no PyTorch"
+Unmute,0.49,horizontal-voice-agents,launch-hn,,2026-12-12,2026-12-12,"a single definition for voice agents, pushed to any stack"
+gradium-ai,0.41,horizontal-voice-agents,github,,2026-12-12,2026-12-12,Open source framework to vibecode and prototype voice agents with Gradium APIs
+Helix,0.4,,funding;news,,2026-12-12,2026-12-12,Voice-based human verification startup Helix raises ¥990 million; Siri co-founder joins as advisor
+Lynpoint,0.41,telephony-transport,github,https://www.cyberverse.cc,2026-12-12,2026-12-12,"Self hosted, real-time digital human agent platform. Build voice-first AI agents with WebRTC, persona memory, tools, RAG, and optional digital-human video."
+ThunderPhone,0.44,horizontal-voice-agents,news,,2026-12-12,2026-12-12,"Voice AI Startup ThunderPhone Launches v3 Architecture and Zeus, an Agentic Harness for Phone Agents"

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice AI Agents Landscape: self-updating market map</title>
+  <meta name="description" content="A living, ranked map of the voice AI agents market: 180+ companies, 29 segments, automated discovery of new players and transparent momentum scoring.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="brand">
+        <h1>Voice AI Agents Landscape</h1>
+        <p class="sub">A self-updating, ranked market map. New players are discovered automatically; every score is explained.</p>
+      </div>
+      <div class="pills" id="pills" aria-label="Summary statistics"></div>
+    </div>
+  </header>
+
+  <nav class="tabs wrap" role="tablist" aria-label="Views">
+    <button role="tab" data-view="map" aria-selected="true">Market map</button>
+    <button role="tab" data-view="board" aria-selected="false">Leaderboard</button>
+    <button role="tab" data-view="segments" aria-selected="false">Segment dynamics</button>
+    <button role="tab" data-view="watch" aria-selected="false">Watchlist</button>
+    <button role="tab" data-view="movers" aria-selected="false">Movers</button>
+    <a class="ext" href="https://github.com/cobusgreyling/voice-ai-landscape/blob/main/docs/METHODOLOGY.md">Methodology</a>
+    <a class="ext" href="https://github.com/cobusgreyling/voice-ai-landscape">GitHub</a>
+  </nav>
+
+  <section class="filters wrap" id="filters" aria-label="Filters">
+    <input id="q" type="search" placeholder="Search companies, segments, products…" aria-label="Search">
+    <select id="f-kind" aria-label="Company type"><option value="">All types</option></select>
+    <select id="f-tier" aria-label="Tier"><option value="">All tiers</option></select>
+    <label class="chk"><input type="checkbox" id="f-hot"> Flagged hot</label>
+    <label class="chk"><input type="checkbox" id="f-auto"> Auto-discovered</label>
+  </section>
+
+  <main class="wrap" id="main"></main>
+
+  <aside id="drawer" class="drawer" aria-hidden="true" role="dialog" aria-label="Company details">
+    <button class="close" id="drawer-close" aria-label="Close">×</button>
+    <div id="drawer-body"></div>
+  </aside>
+  <div id="scrim" class="scrim"></div>
+
+  <footer class="wrap foot">
+    <p>Data sources: public press (Google News RSS), Hacker News, GitHub, Y Combinator directory, company websites and two analyst maps (Dealroom, SuperBryn). Scores are relative signals, not investment advice.
+    Missing or wrong? <a href="https://github.com/cobusgreyling/voice-ai-landscape/issues/new/choose">Open an issue</a> or send a PR to <code>data/companies.yaml</code>.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

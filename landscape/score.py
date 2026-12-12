@@ -168,7 +168,7 @@ def segment_stats(companies: list[dict], rows: list[dict], signals: dict, taxono
         sizes = sorted(s["companies"] for s in stats)
         med_heat, med_size = heats[len(heats) // 2], sizes[len(sizes) // 2]
         for s in stats:
-            hot, crowded = s["heat"] >= med_heat, s["companies"] > med_size
+            hot, crowded = s["heat"] >= max(med_heat, w["min_hot_heat"]), s["companies"] > med_size
             s["quadrant"] = ("Hot and crowded" if hot and crowded else "Hot and open" if hot
                              else "Mature and crowded" if crowded else "Quiet")
     return sorted(stats, key=lambda s: -s["heat"])

@@ -1,10 +1,10 @@
 """Assemble everything a renderer needs into one JSON-serialisable dict."""
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, timedelta
 
 from . import score as scoring
-from .util import now_iso
+from .util import now_iso, parse_date
 
 
 def build(companies: list[dict], candidates: list[dict], signals: dict, rows: list[dict], seg_stats: list[dict],
@@ -51,6 +51,21 @@ def build(companies: list[dict], candidates: list[dict], signals: dict, rows: li
         })
     out_cands.sort(key=lambda c: -c["watch_score"])
 
+    cutoff = day - timedelta(days=150)
+    recent = []
+    for c in out_companies:
+        for ev in signals.get(c["id"], {}).get("funding", {}).get("events", []):
+            d = parse_date(ev["date"])
+            if d and d >= cutoff:
+                recent.append({"name": c["name"], "tracked": True, "amount_usd": ev["amount_usd"], "round": ev.get("round"),
+                               "date": ev["date"], "title": ev["title"], "link": ev["link"], "segment": (c["segment_names"] or [""])[0]})
+    for c in out_cands:
+        f = c.get("funding")
+        if f and parse_date(f.get("date")) and parse_date(f["date"]) >= cutoff:
+            recent.append({"name": c["name"], "tracked": False, "amount_usd": f["amount_usd"], "round": f.get("round"),
+                           "date": f["date"], "title": f.get("title", ""), "link": f.get("link"), "segment": c.get("segment_name") or ""})
+    recent.sort(key=lambda e: e["date"], reverse=True)
+
     movers_up = sorted((c for c in out_companies if c["rank_change"] > 0), key=lambda c: -c["rank_change"])[:8]
     movers_down = sorted((c for c in out_companies if c["rank_change"] < 0), key=lambda c: c["rank_change"])[:8]
     analyst_maps = sorted({m for c in companies for m in c.get("maps", []) if m != "maintainers"})
@@ -65,7 +80,7 @@ def build(companies: list[dict], candidates: list[dict], signals: dict, rows: li
         },
         "layers": taxonomy["layers"], "segments": seg_stats,
         "segment_meta": {s["id"]: {"name": s["name"], "layer": s["layer"], "description": s["description"]} for s in taxonomy["segments"]},
-        "companies": out_companies, "candidates": out_cands,
+        "companies": out_companies, "candidates": out_cands, "recent_funding": recent,
         "movers": {"up": movers_up, "down": movers_down, "new": [c for c in out_companies if c["new"]],
                    "new_funding": new_funding},
         "weights": cfg["weights"],

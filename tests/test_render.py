@@ -6,7 +6,7 @@ def test_money_format():
     assert money(None) == "n/a"
     assert money(25_000_000) == "$25M"
     assert money(1_500_000_000) == "$1.5B"
-    assert money(4_200_000) == "$4.2M"
+    assert money(4_200_000) == "$4.2M" and money(12_500_000) == "$12.5M" and money(350_000_000) == "$350M"
     assert money(500_000) == "$500K"
 
 

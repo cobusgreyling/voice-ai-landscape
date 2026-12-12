@@ -23,8 +23,8 @@ _ROUND = re.compile(r"\b(pre-?seed|seed|series\s+[a-h]\d?|growth round|bridge)\b
 _MULT = {"billion": 1e9, "bn": 1e9, "b": 1e9, "million": 1e6, "mn": 1e6, "m": 1e6, "k": 1e3, "crore": 1e7, "cr": 1e7, "lakh": 1e5}
 
 
-_VALUATION_BEFORE = re.compile(r"(\bat|\bvalued at|\bvaluation (?:of|at)|\bvaluation|\bworth)\s*$", re.IGNORECASE)
-_VALUATION_AFTER = re.compile(r"\s*(?:\w+\s+)?(?:valuation|valued)\b", re.IGNORECASE)
+_VALUATION_BEFORE = re.compile(r"(valuation|valued|worth|\bat)\b[^$]{0,24}$", re.IGNORECASE)
+_VALUATION_AFTER = re.compile(r"\s*(?:post-money\s+|pre-money\s+)?(?:valuation|valued)\b", re.IGNORECASE)
 _UNCONFIRMED = re.compile(
     r"\b(in talks|talks to|reportedly|plans? to|seeks?|seeking|eyes?|considering|tender offer|in discussions|"
     r"looking to|set to|about to|could|aims? to|weighs?)\b", re.IGNORECASE)
@@ -36,7 +36,7 @@ _NOT_A_ROUND = re.compile(r"\b(tender offer|secondary sale|buyback|acquisition o
 def parse_amount(text: str) -> float | None:
     """First dollar amount that is money raised: valuations ('at $4B valuation') are skipped."""
     for m in _AMOUNT.finditer(text):
-        if _VALUATION_BEFORE.search(text[max(0, m.start() - 24): m.start()]) or _VALUATION_AFTER.match(text[m.end():]):
+        if _VALUATION_BEFORE.search(text[max(0, m.start() - 40): m.start()]) or _VALUATION_AFTER.match(text[m.end():]):
             continue
         fx = _FX.get(m.group("cur").strip().lower(), 1.0)
         return float(m.group("num").replace(",", ".")) * _MULT[m.group("unit").lower()] * fx

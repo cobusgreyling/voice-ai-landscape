@@ -63,6 +63,17 @@ def watchlist_md(b: dict, n: int = 15) -> str:
     return "\n".join(lines)
 
 
+def funding_md(b: dict, n: int = 15) -> str:
+    if not b["recent_funding"]:
+        return "_No funding headlines detected yet._"
+    lines = ["| Date | Company | Amount | Round | Segment | Source |", "|---|---|--:|---|---|---|"]
+    for e in b["recent_funding"][:n]:
+        name = md(e["name"]) + ("" if e["tracked"] else " ✦")
+        lines.append(f"| {e['date']} | {name} | {money(e['amount_usd'])} | {e.get('round') or '–'} | {md(e['segment'])} | "
+                     f"{link(md(e['title'])[:60].rstrip() + ('…' if len(e['title']) > 60 else ''), e['link'])} |")
+    return "\n".join(lines) + "\n\n✦ = not yet on the main ranking (watchlist)."
+
+
 def movers_md(b: dict) -> str:
     m = b["movers"]
     if not (m["up"] or m["down"] or m["new"] or m["new_funding"]):
@@ -141,6 +152,6 @@ def write_all(b: dict) -> None:
     if readme.exists():
         text = readme.read_text(encoding="utf-8")
         for name, body in (("stats", stats_md(b)), ("leaderboard", leaderboard_md(b)), ("rising", rising_md(b)), ("segments", segments_md(b)),
-                           ("watchlist", watchlist_md(b)), ("movers", movers_md(b))):
+                           ("watchlist", watchlist_md(b)), ("funding", funding_md(b)), ("movers", movers_md(b))):
             text = _replace_block(text, name, body)
         readme.write_text(text, encoding="utf-8")

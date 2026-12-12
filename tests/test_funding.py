@@ -56,3 +56,9 @@ def test_foreign_currency_and_descriptors():
     assert headline_subject("Iceland-based Treble raises $18 million") == "Treble"
     assert headline_subject("YC-backed Elbic raises $3M") == "Elbic"
     assert headline_subject("French AgTech startup Tellia raises €4.3 million") == "Tellia"
+
+
+def test_valuation_headlines_report_the_round_not_the_valuation():
+    assert parse_amount("EliseAI Raises $350M as Valuation Doubles to $4B") == 350e6
+    assert parse_amount("raises $150M at a $1.2B valuation") == 150e6
+    assert parse_amount("raises $20M, valued at $200M") == 20e6

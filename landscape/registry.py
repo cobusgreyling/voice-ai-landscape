@@ -1,6 +1,8 @@
 """Identity resolution: decide whether a name or domain is already tracked, rejected or a duplicate."""
 from __future__ import annotations
 
+import re
+
 from .util import norm_name, root_domain
 
 # Domains that say nothing about a specific company.
@@ -33,6 +35,11 @@ class Registry:
         key = norm_name(name)
         if key in self.by_name:
             return self.by_name[key]
+        words = re.split(r"[\s(]+", name.strip())
+        if len(words) >= 2:  # "Wispr Flow", "Elbic (formerly X)" resolve to the tracked "Wispr", "Elbic"
+            first = norm_name(words[0])
+            if len(first) >= 4 and first in self.by_name:
+                return self.by_name[first]
         d = root_domain(website)
         if d and d not in GENERIC_DOMAINS and d in self.by_domain:
             return self.by_domain[d]

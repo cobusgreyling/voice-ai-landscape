@@ -15,7 +15,7 @@ log = logging.getLogger("landscape.enrich")
 
 ALL_SOURCES = ("news", "funding", "hn", "github", "web")
 FUNDING_KINDS = {"startup", "scaleup", "oss"}
-FUNDING_VERSION = 2   # bump when the extractor changes so stale events are not carried forward
+FUNDING_VERSION = 3   # bump when the extractor changes so stale events are not carried forward
 
 
 def match_terms(entity: dict) -> list[str]:

@@ -1,0 +1,22 @@
+# Names that discovery must never propose again. Add via `python -m landscape reject`.
+- name: COSS-India
+  reason: government open-source programme
+  date: '2026-12-12'
+- name: google-gemini
+  reason: Google's GitHub org, not a separate company
+  date: '2026-12-12'
+- name: NatWest Group
+  reason: a bank (buyer), not a vendor
+  date: '2026-12-12'
+- name: Project-N-E-K-O
+  reason: hobby open-source project
+  date: '2026-12-12'
+- name: pydantic
+  reason: Python library vendor, not a voice AI company
+  date: '2026-12-12'
+- name: QwenAudio
+  reason: Alibaba Qwen research project
+  date: '2026-12-12'
+- name: White
+  reason: Launch HN product name for a white-label offering of another tracked vendor
+  date: '2026-12-12'

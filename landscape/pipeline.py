@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import logging
 import sys
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 
 from . import bundle, discover, enrich, render, report, score, snapshot, store
 from .util import parse_date, today
@@ -28,7 +28,7 @@ def last_update_day(signals: dict) -> date | None:
 
 def update(*, do_discover: bool = True, do_enrich: bool = True, sources: set[str] | None = None, only: set[str] | None = None,
            limit: int | None = None, promote: bool = True, write: bool = True, day: date | None = None,
-           write_report: bool = True) -> dict:
+           write_report: bool = True, max_age_hours: float = 0) -> dict:
     taxonomy, cfg = store.load_taxonomy(), store.load_scoring()
     companies, candidates, rejected = store.load_companies(), store.load_candidates(), store.load_rejected()
     signals = store.load_signals()
@@ -54,6 +54,12 @@ def update(*, do_discover: bool = True, do_enrich: bool = True, sources: set[str
         top_cands = sorted(candidates, key=lambda c: -c.get("confidence", 0))[: cfg["discovery"]["enrich_top_n"]]
         if not only:
             targets += top_cands
+        if max_age_hours:
+            fresh_after = datetime.now(timezone.utc) - timedelta(hours=max_age_hours)
+            def is_fresh(e):
+                stamp = signals.get(e["id"], {}).get("updated")
+                return bool(stamp) and datetime.fromisoformat(stamp) > fresh_after
+            targets = [e for e in targets if not is_fresh(e)]
         if limit:
             targets = targets[:limit]
         print(f"Enriching {len(targets)} entities…", file=sys.stderr)

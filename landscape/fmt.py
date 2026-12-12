@@ -6,8 +6,10 @@ def money(usd: float | None) -> str:
         return "n/a"
     if usd >= 1e9:
         return f"${usd / 1e9:.1f}B".replace(".0B", "B")
+    if usd >= 1e8:
+        return f"${usd / 1e6:.0f}M"
     if usd >= 1e6:
-        return f"${usd / 1e6:.0f}M" if usd >= 1e7 else f"${usd / 1e6:.1f}M".replace(".0M", "M")
+        return f"${usd / 1e6:.1f}M".replace(".0M", "M")
     return f"${usd / 1e3:.0f}K"
 
 

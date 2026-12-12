@@ -55,6 +55,13 @@ segments:
     description: Testing, simulation, monitoring and QA for voice agents.
     keywords: [voice agent testing, test voice agents, simulate calls, voice agent evaluation, voice agent monitoring, voice observability, call qa, agent simulation, evals for voice, load test voice]
 
+  # ---------------------------------------------------------------- application: horizontal
+  - id: horizontal-voice-agents
+    layer: application
+    name: Horizontal voice agents
+    description: General-purpose voice agent products and newcomers not yet tied to a single vertical (also the landing segment for discovered companies the classifier cannot place).
+    keywords: [voice agents, ai phone calls, phone agent, ai voice agent, voice ai agents, automate phone calls, ai calling, outbound calls, inbound calls, call automation]
+
   # ---------------------------------------------------------------- application: healthcare
   - id: healthcare-front-office
     layer: application

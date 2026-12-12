@@ -1,0 +1,24 @@
+name: CI
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["data/history/**", "reports/**"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pytest
+      - run: python -m landscape validate
+      - run: python -m pytest -q
+      - name: Re-score offline and make sure the site data is in sync
+        run: |
+          python -m landscape score
+          git diff --exit-code -- README.md LANDSCAPE.md data/exports || (echo "Generated files are stale: run 'python -m landscape score' and commit." && exit 1)

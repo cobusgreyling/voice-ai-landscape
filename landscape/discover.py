@@ -19,6 +19,7 @@ _BAD_NAME = re.compile(
 _NOT_A_COMPANY = re.compile(r"\b(dropout|founders?|former|ex-|veteran|ceo|alumni|students?|university|researchers?)\b", re.IGNORECASE)
 _PLACES = {"british", "american", "german", "french", "indian", "chinese", "japanese", "israeli", "canadian", "european", "us", "uk",
            "london", "berlin", "paris", "bengaluru", "singapore", "swedish", "dutch", "finnish", "danish", "spanish", "korean", "australian"}
+FALLBACK_SEGMENT = "horizontal-voice-agents"
 _SOURCE_BONUS = {"yc": 0.20, "launch-hn": 0.15, "funding": 0.20, "github": 0.15, "news": 0.05}
 
 
@@ -52,7 +53,7 @@ def news_candidates(queries: list[str], days: int) -> list[dict]:
             if m:
                 amt = funding.parse_amount(it["title"][m.end():])
                 if amt:
-                    ev = {"amount_usd": amt, "round": (funding._ROUND.search(it["title"]) or [None, None])[1]}
+                    ev = {"amount_usd": amt, "round": (lambda r: r.group(1).title() if r else None)(funding._ROUND.search(it["title"]))}
             out.append({
                 "name": subject, "description": it["title"], "website": "",
                 "funding": {**ev, "link": it["link"], "date": it["date"], "title": it["title"]} if ev else None,
@@ -91,8 +92,10 @@ def resolve_websites(records: list[dict], limit: int = 40, workers: int = 6) -> 
         base = re.sub(r"[^a-z0-9]", "", norm_name(rec["name"]) or rec["name"].lower())
         if len(base) < 3:
             return rec, None
-        for tld in (".ai", ".com", ".io", ".co", ".app", ".dev"):
-            url = f"https://{base}{tld}"
+        guesses = [f"{base}{t}" for t in (".ai", ".com", ".io", ".co", ".app", ".dev")]
+        guesses += [f"{p}{base}{t}" for p in ("get", "try", "use", "hey", "meet") for t in (".com", ".ai")]
+        for host in guesses:
+            url = f"https://{host}"
             p = web.probe(url, rec["name"])
             if (p.get("reachable") and not p.get("blocked") and p.get("name_on_page")
                     and (p.get("voice_strong", 0) > 0 or p.get("voice_weak", 0) >= 3)):
@@ -112,6 +115,8 @@ def merge(raw: list[dict], registry: Registry, existing: list[dict]) -> list[dic
     """Fold raw hits into one record per company, preserving history from earlier runs."""
     pool: dict[str, dict] = {}
     for c in existing:
+        if registry.find(c["name"], c.get("website"), c.get("github")) or registry.is_rejected(c["name"]):
+            continue
         pool[norm_name(c["name"])] = c
     for hit in raw:
         name = hit["name"].strip()
@@ -148,6 +153,8 @@ def score_candidate(rec: dict, probe: dict | None = None) -> dict:
                                   " ".join(s.get("note", "") for s in rec["sources"])]))
     relevance = classify.voice_relevance(text)
     seg, seg_conf, ranked = classify.classify(text)
+    if seg is None and relevance >= 0.6:
+        seg = FALLBACK_SEGMENT
     types = {s["type"] for s in rec["sources"]}
     if rec.get("github") and not any(s["type"] == "github" and s.get("stars", 0) > 0 for s in rec["sources"]):
         types.discard("github")
@@ -167,6 +174,8 @@ def score_candidate(rec: dict, probe: dict | None = None) -> dict:
     rec["web_verified"] = web_ok
     rec["signals"] = sorted(types)
     rec["kind"] = "oss" if types == {"github"} else "startup"
+    if rec["kind"] == "oss":
+        rec["confidence"] = round(max(0.0, rec["confidence"] - 0.08), 2)
     return rec
 
 

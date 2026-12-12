@@ -16,7 +16,8 @@ def test_seed_covers_both_source_maps():
 def test_every_segment_has_members():
     tax = store.load_taxonomy()
     used = {s for c in store.load_companies() for s in c["segments"]}
-    assert {s["id"] for s in tax["segments"]} <= used
+    # the fallback segment only fills when discovery finds companies it cannot place
+    assert {s["id"] for s in tax["segments"]} - {"horizontal-voice-agents"} <= used
 
 
 def test_hot_flags_survive_from_dealroom_map():
