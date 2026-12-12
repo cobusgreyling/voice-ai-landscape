@@ -1,0 +1,165 @@
+# Taxonomy of the voice AI agents market.
+# `layer` groups segments into the stack: infrastructure (picks and shovels),
+# application (vertical / horizontal agents) and platform (contact-centre incumbents).
+# `keywords` drive the classifier that places newly discovered companies.
+# Weights: a keyword hit counts once per distinct keyword found in the text.
+
+layers:
+  - id: infrastructure
+    name: Infrastructure
+    description: Models, runtimes, telephony and tooling that every voice agent is built on.
+  - id: application
+    name: Application
+    description: Vertical and horizontal voice agents sold to end businesses.
+
+segments:
+  # ---------------------------------------------------------------- infrastructure
+  - id: orchestration-runtime
+    layer: infrastructure
+    name: Orchestration and runtime
+    description: Frameworks and hosted platforms that wire STT, LLM, TTS and telephony into a live voice agent.
+    keywords: [voice agent platform, voice agent infrastructure, voice agent api, build voice agents, voice ai platform, realtime agents, voice agent framework, voice agents for developers, developer platform for voice, programmable voice agents, openrouter for voice]
+  - id: speech-to-speech
+    layer: infrastructure
+    name: Speech-to-speech models
+    description: Native audio-in, audio-out models that skip the STT-LLM-TTS cascade.
+    keywords: [speech-to-speech, speech to speech, full-duplex, realtime voice model, native audio model, voice foundation model, conversational speech model, audio language model]
+  - id: reasoning-models
+    layer: infrastructure
+    name: Reasoning models
+    description: General LLMs that sit in the brain of most voice agents.
+    keywords: [foundation model, frontier model, large language model provider, llm api]
+  - id: text-to-speech
+    layer: infrastructure
+    name: Text to speech
+    description: Synthetic voice generation, cloning and expressive speech.
+    keywords: [text-to-speech, text to speech, tts, voice cloning, voice synthesis, speech synthesis, synthetic voices, ai voices, voice generation, voiceover]
+  - id: speech-recognition
+    layer: infrastructure
+    name: Speech recognition
+    description: Speech-to-text and transcription APIs for streaming and batch audio.
+    keywords: [speech-to-text, speech to text, speech recognition, transcription api, asr, stt, streaming transcription, real-time transcription]
+  - id: audio-turn-detection
+    layer: infrastructure
+    name: Audio and turn detection
+    description: Noise cancellation, VAD, interruption and end-of-turn detection.
+    keywords: [turn detection, voice activity detection, vad, noise cancellation, end-of-turn, interruption handling, wake word, background noise, audio enhancement]
+  - id: telephony-transport
+    layer: infrastructure
+    name: Telephony and transport
+    description: Carriers, SIP and WebRTC transport that connect agents to phone networks.
+    keywords: [sip trunking, telephony api, cpaas, phone numbers api, webrtc, voice api, carrier, programmable voice, pstn]
+  - id: evaluation-observability
+    layer: infrastructure
+    name: Evaluation and observability
+    description: Testing, simulation, monitoring and QA for voice agents.
+    keywords: [voice agent testing, test voice agents, simulate calls, voice agent evaluation, voice agent monitoring, voice observability, call qa, agent simulation, evals for voice, load test voice]
+
+  # ---------------------------------------------------------------- application: healthcare
+  - id: healthcare-front-office
+    layer: application
+    name: Healthcare front office
+    description: Scheduling, intake and call handling for clinics and health systems.
+    keywords: [patient scheduling, front desk, medical practice, clinic, appointment scheduling, patient calls, health system, patient access, medical receptionist, dental, healthcare call center, patient intake]
+  - id: healthcare-revenue-cycle
+    layer: application
+    name: Healthcare revenue cycle
+    description: Payer calls, benefit verification, prior auth and claims follow-up.
+    keywords: [revenue cycle, benefit verification, prior authorization, prior auth, claims follow-up, payer calls, insurance verification, denials, rcm, medical billing, eligibility verification]
+  - id: ambient-documentation
+    layer: application
+    name: Ambient documentation
+    description: Clinical scribes that turn conversations into notes and codes.
+    keywords: [ambient scribe, clinical documentation, ai scribe, medical scribe, clinical notes, ehr documentation]
+  - id: patient-outreach
+    layer: application
+    name: Patient outreach
+    description: Proactive calls for care gaps, follow-ups and chronic care.
+    keywords: [patient outreach, care gaps, follow-up calls, chronic care, care management, patient engagement, post-discharge, remote patient monitoring, clinical agents]
+  - id: insurance
+    layer: application
+    name: Insurance
+    description: Agencies, carriers and claims teams.
+    keywords: [insurance agency, insurance agents, insurance carriers, claims intake, first notice of loss, fnol, policyholder, medicare, broker, insurance calls, insurtech]
+  # ---------------------------------------------------------------- application: financial
+  - id: financial-collections
+    layer: application
+    name: Financial services and collections
+    description: Collections, lending and servicing calls.
+    keywords: [debt collection, collections, accounts receivable, lending, loan servicing, delinquency, receivables, payment reminders, mortgage, credit, repayment]
+  - id: banking-credit-unions
+    layer: application
+    name: Banking and credit unions
+    description: Retail banking contact centres and member service.
+    keywords: [credit union, community bank, banking contact center, member service, digital banking, financial institution, bank customers, retail banking]
+  # ---------------------------------------------------------------- application: horizontal
+  - id: enterprise-customer-service
+    layer: application
+    name: Enterprise customer service
+    description: AI-native agents that resolve customer conversations end to end.
+    keywords: [customer service agent, customer support, customer experience, ai agents for customer, contact center ai, cx, support automation, resolve customer, customer care, enterprise voice agents, call center automation]
+  - id: contact-centre-incumbents
+    layer: application
+    name: Contact centre incumbents
+    description: CCaaS, UCaaS and CRM platforms adding native voice agents.
+    keywords: [ccaas, contact center as a service, ucaas, unified communications, cloud contact center, omnichannel contact center, workforce engagement, crm platform]
+  - id: recruiting-screening
+    layer: application
+    name: Recruiting and screening
+    description: AI interviewers, candidate screening and staffing calls.
+    keywords: [ai interviewer, candidate screening, recruiting, recruiter, staffing, hiring, talent acquisition, job interviews, applicants]
+  - id: home-services
+    layer: application
+    name: Home services and front desk
+    description: AI receptionists for SMBs and trades (HVAC, plumbing, salons).
+    keywords: [ai receptionist, home services, hvac, plumbing, small business phone, answering service, missed calls, field service, contractors, salon, virtual receptionist, after-hours calls]
+  - id: sales-enablement
+    layer: application
+    name: Sales and enablement
+    description: Outbound SDRs, lead qualification and sales coaching.
+    keywords: [ai sdr, outbound sales, lead qualification, sales calls, cold calling, speed to lead, sales development, appointment setting, sales agent, revenue team]
+  - id: restaurants-qsr
+    layer: application
+    name: Restaurants and QSR
+    description: Phone and drive-thru ordering.
+    keywords: [restaurant, drive-thru, drive thru, qsr, order taking, phone orders, food ordering, quick service, pizza, franchise ordering]
+  - id: auto-dealerships
+    layer: application
+    name: Auto dealerships
+    description: Service-lane, BDC and sales phones for dealers.
+    keywords: [dealership, auto dealer, automotive, service department, bdc, car dealer, service appointments, dealer groups]
+  - id: real-estate
+    layer: application
+    name: Real estate and property
+    description: Leasing, property management and brokerage calls.
+    keywords: [property management, leasing, real estate, multifamily, tenant, landlords, leasing agent, brokerage, rental, resident]
+  - id: logistics-fleet
+    layer: application
+    name: Logistics and fleet
+    description: Freight brokerage check calls, dispatch and driver comms.
+    keywords: [freight, logistics, carrier calls, trucking, broker, dispatch calls, fleet, supply chain, check calls, shipping, load booking]
+  - id: government-emergency
+    layer: application
+    name: Government and emergency
+    description: 911, non-emergency lines, and public-sector services.
+    keywords: ['911', emergency dispatch, public safety, non-emergency, government, municipal, public sector, emergency call, psap, citizens, '311']
+  - id: legal-hospitality
+    layer: application
+    name: Legal, travel and hospitality
+    description: Law firms, hotels, travel and reservations.
+    keywords: [law firm, legal intake, attorney, hotel, hospitality, guest, reservations, travel, booking, concierge, front desk hotel, lodging]
+  - id: retail-ecommerce
+    layer: application
+    name: Retail and e-commerce
+    description: Order status, returns and shopper support.
+    keywords: [ecommerce, e-commerce, retail, shopify, order status, returns, shoppers, online store, merchants, dtc, consumer brands]
+  - id: india
+    layer: application
+    name: India
+    description: Indic-language voice AI and India-headquartered vendors.
+    keywords: [indic, hindi, indian languages, india, vernacular, regional languages, multilingual voice india]
+
+# Generic terms that mark a headline or description as being about voice AI at all.
+voice_terms:
+  strong: [voice ai, voice agent, voice agents, ai voice, voice assistant, conversational ai, ai receptionist, phone agent, ai phone, speech-to-speech, text-to-speech, speech recognition, voice bot, voicebot, ai calling, ai caller, call center ai, ai call center, voice-first, voice automation, realtime voice, real-time voice, voice-enabled, telephony]
+  weak: [voice, speech, phone, calls, call center, contact center, ivr, transcription, conversational, speak, speaking, audio, receptionist, dialer, answering]

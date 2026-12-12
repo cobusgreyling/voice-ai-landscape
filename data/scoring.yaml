@@ -1,0 +1,80 @@
+# Scoring configuration. Every number that influences a rank lives here and is documented in docs/METHODOLOGY.md.
+# Each component yields 0..1. Components that do not apply to a company (e.g. funding for Microsoft, GitHub for a
+# company with no public org) are dropped and the remaining weights are re-normalised, so absence of data
+# never reads as weakness.
+
+weights:
+  momentum_news: 0.28      # volume of voice-AI-relevant press in the last 30 / 90 days
+  momentum_hn: 0.05        # Hacker News attention (points) in the last 90 days
+  open_source: 0.10        # GitHub org stars + recency of pushes (only for companies with a GitHub org)
+  funding: 0.20            # largest round detected or recorded (startups and scaleups only)
+  consensus: 0.15          # appears on multiple analyst maps, flagged hot, spans several segments
+  scale: 0.10              # prior by company kind (distribution, installed base, capital)
+  product_evidence: 0.12   # live website, voice-relevant copy, pricing/docs/careers pages
+
+caps:
+  news_30d: 30             # mentions at/above which the 30d news score saturates (log scale)
+  news_90d: 80
+  hn_points_90d: 600
+  github_stars: 60000
+  funding_floor_usd: 500000
+  funding_ceiling_usd: 3000000000
+
+news_mix: {d30: 0.65, d90: 0.35}
+
+kind_prior:               # how much distribution / balance sheet a company starts with
+  bigtech: 1.00
+  modellab: 0.90
+  incumbent: 0.85
+  scaleup: 0.60
+  oss: 0.40
+  startup: 0.25
+
+funding_applies_to: [startup, scaleup]
+
+consensus:
+  per_extra_map: 0.35      # first map is free; every additional analyst map adds this
+  hot_flag: 0.25
+  per_extra_segment: 0.12  # capped at max_extra_segments
+  max_extra_segments: 3
+  base: 0.20
+
+# Tier = position in the ranked list (percentile of overall score).
+tiers:
+  leader: 0.10
+  contender: 0.30
+  emerging: 0.65         # everything beyond this is "watch"
+
+# Segment dynamics shown on the market map.
+segments:
+  heat_news_weight: 0.6
+  heat_funding_weight: 0.4
+
+# ---- discovery -------------------------------------------------------------------------------------------------
+discovery:
+  lookback_days: 120
+  yc_batches_back: 6              # how many recent YC batches to scan
+  github_min_stars: 150
+  github_queries:
+    - "topic:voice-agent"
+    - "topic:voice-ai"
+    - "topic:conversational-ai voice"
+    - "voice agent framework in:description"
+    - "realtime voice agent in:description"
+  hn_queries:
+    - "Launch HN voice"
+    - "Show HN voice agent"
+    - "Launch HN phone calls AI"
+  news_queries:
+    - "voice AI startup raises"
+    - "AI voice agents raises seed"
+    - "voice agent startup Series A"
+    - "conversational AI phone agents funding"
+    - "AI receptionist startup raises"
+    - "AI phone calls startup emerges from stealth"
+    - "speech AI startup funding round"
+  promote_confidence: 0.80        # auto-promote at or above this confidence
+  promote_requires_website: true
+  min_keep_confidence: 0.40       # below this a candidate is dropped from the queue
+  stale_days: 150                 # candidates unseen for this long are pruned
+  enrich_top_n: 80                # how many candidates get full signal enrichment per run
