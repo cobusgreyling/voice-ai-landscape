@@ -3,8 +3,6 @@ from __future__ import annotations
 
 import re
 
-from .util import contains_name
-
 _VERB = re.compile(
     r"\b(raises?|raised|secures?|secured|closes?|closed|lands?|bags|nabs|banks|snags|scores|"
     r"completes?|announces?|unveils?|emerges?|launches?|debuts?|nets?|attracts?)\b",
@@ -49,12 +47,10 @@ _CONJ = re.compile(r"\b(as|after|while|but|and|with|amid|before|following|from|b
 def _is_subject(head: str, term: str) -> bool:
     """The term sits right before the verb: only a short appositive (', a voice startup,') may separate them."""
     flags = 0 if (term.isalpha() and len(term) > 2) else re.IGNORECASE
-    m = None
-    for m in re.finditer(r"(?<![A-Za-z0-9])" + re.escape(term) + r"(?![A-Za-z0-9])", head, flags):
-        pass
-    if not m:
+    matches = list(re.finditer(r"(?<![A-Za-z0-9])" + re.escape(term) + r"(?![A-Za-z0-9])", head, flags))
+    if not matches:
         return False
-    rest = head[m.end():]
+    rest = head[matches[-1].end():]
     return len(rest.split()) <= 3 and not _CONJ.search(rest) and not re.search(r"['’]s\b|\bex-", rest)
 
 

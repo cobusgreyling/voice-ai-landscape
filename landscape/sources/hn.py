@@ -20,7 +20,7 @@ def search(query: str, days: int = 90) -> list[dict]:
 
 
 def company_attention(match_terms: list[str], website: str | None, days: int = 90) -> dict:
-    hits = search('"%s"' % match_terms[0], days)
+    hits = search(f'"{match_terms[0]}"', days)
     dom = domain_of(website)
     kept = []
     for h in hits:

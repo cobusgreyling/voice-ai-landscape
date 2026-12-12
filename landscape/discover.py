@@ -9,7 +9,7 @@ from . import classify, funding
 from .http import FetchError
 from .registry import GENERIC_DOMAINS, Registry
 from .sources import github, hn, news, web, yc
-from .util import domain_of, norm_name, parse_date, root_domain, slugify, today
+from .util import norm_name, parse_date, root_domain, slugify, today
 
 log = logging.getLogger("landscape.discover")
 
