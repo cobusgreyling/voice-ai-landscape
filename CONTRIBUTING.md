@@ -29,6 +29,10 @@ python -m pytest
 python -m landscape update --no-discover --only acme-voice   # optional: pull its signals
 ```
 
+## Develop
+
+`make setup`, then `make test`, `make lint`, `make score` (offline re-render), `make serve` (preview the site). The test suite never touches the real data: `tests/conftest.py` builds an isolated sandbox via `landscape.paths.use_root`. You can do the same by hand with `LANDSCAPE_ROOT=/path/to/copy python -m landscape ...`.
+
 ## Review the discovery queue
 
 `python -m landscape candidates` lists what the engine found. `promote` and `reject` move entries; rejections are remembered in `data/rejected.yaml` so they never come back.
