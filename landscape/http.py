@@ -42,6 +42,20 @@ def _throttle(host: str) -> None:
         time.sleep(wait)
 
 
+# Client errors that retrying cannot fix. GitHub's 403 is its rate-limit signal: waiting a few seconds will not help either.
+NO_RETRY = frozenset({400, 401, 403, 404, 410, 451})
+MAX_RETRY_AFTER = 30.0
+
+_sleep = time.sleep  # indirection so tests can run retries instantly
+
+
+def _retry_delay(attempt: int, retry_after: str | None) -> float:
+    """Exponential backoff, or the server's Retry-After (seconds) when it gives one, capped."""
+    if retry_after and retry_after.strip().isdigit():
+        return min(float(retry_after), MAX_RETRY_AFTER)
+    return min(2 ** attempt * 1.5, 12.0)
+
+
 def fetch(url: str, *, headers: dict | None = None, timeout: float = 25, retries: int = 3,
           browser: bool = False, max_bytes: int = 4_000_000) -> bytes:
     host = url.split("/")[2] if "//" in url else url
@@ -51,22 +65,23 @@ def fetch(url: str, *, headers: dict | None = None, timeout: float = 25, retries
         hdrs["Authorization"] = f"Bearer {token}"
         hdrs["Accept"] = "application/vnd.github+json"
     hdrs.update(headers or {})
-    last: Exception | None = None
+    last: FetchError | None = None
     for attempt in range(retries + 1):
         _throttle(host)
+        retry_after = None
         try:
             req = urllib.request.Request(url, headers=hdrs)
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return resp.read(max_bytes)
         except urllib.error.HTTPError as exc:
             last = FetchError(f"HTTP {exc.code} for {url}", exc.code)
-            if exc.code in (400, 401, 403, 404, 410, 451) and not (exc.code == 403 and host == "api.github.com"):
+            if exc.code in NO_RETRY:
                 break
-            if exc.code == 403 and host == "api.github.com":
-                break
+            retry_after = exc.headers.get("Retry-After") if exc.headers else None
         except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as exc:
             last = FetchError(f"{type(exc).__name__}: {exc} for {url}")
-        time.sleep(min(2 ** attempt * 1.5, 12))
+        if attempt < retries:
+            _sleep(_retry_delay(attempt, retry_after))
     assert last is not None
     raise last
 
