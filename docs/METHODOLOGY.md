@@ -39,7 +39,7 @@ Each component is scaled 0..1 on a **log scale with fixed caps**, so one viral w
 
 ## Segment dynamics
 
-For each segment: company count, hot count, 30-day press total, and funding detected over 24 months. **Heat** = 100 x (0.6 x sqrt(press / max) + 0.4 x sqrt(funding / max)). Segments are *hot* when heat is above the median and at least 20 (so a quiet field is never called hot just because everything is quiet); above the median company count are *crowded*. That yields the four positions on the market map: *Hot and open*, *Hot and crowded*, *Mature and crowded*, *Quiet*.
+For each segment: company count, hot count, 30-day press total, and funding detected over 24 months. **Heat** = 100 x (0.6 x sqrt(press / max) + 0.4 x sqrt(funding / max)). Segments are *hot* when heat is above the median and at least 20 (so a quiet field is never called hot just because everything is quiet); above the median company count are *crowded*. A company that spans several segments (ElevenLabs sits in three) is counted in each, so segment funding totals overlap; the headline funding figure on the site de-duplicates nothing and is a rough size indicator. That yields the four positions on the market map: *Hot and open*, *Hot and crowded*, *Mature and crowded*, *Quiet*.
 
 ## Discovery of new players
 
