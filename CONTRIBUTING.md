@@ -4,7 +4,7 @@ The landscape is only as good as its data. Corrections are the most valuable con
 
 ## Add or fix a company
 
-Edit [`data/companies.yaml`](data/companies.yaml) (or run `python -m landscape add "Name" --segment <id> --website https://...`):
+Edit [`data/companies.yaml`](data/companies.yaml) (field reference: [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md); or run `python -m landscape add "Name" --segment <id> --website https://...`):
 
 ```yaml
 - id: acme-voice            # lowercase slug, unique

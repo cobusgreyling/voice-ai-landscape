@@ -218,6 +218,8 @@ python -m landscape promote <id> --segment <segment>   # accept a candidate
 python -m landscape reject <id> --reason "not voice"   # never propose it again
 python -m landscape add "Acme Voice" --segment home-services --website https://acme.example --kind startup
 python -m landscape validate          # data integrity checks (run in CI)
+python -m landscape update --max-age-hours 20   # resume: skip anything fetched recently
+make help                             # test, lint, serve and other shortcuts
 ```
 
 No API keys are needed. Set `GITHUB_TOKEN` to lift GitHub rate limits (the Actions workflow does this automatically). Everything is plain YAML/JSON in [`data/`](data/); the only dependency is PyYAML.
@@ -228,7 +230,7 @@ No API keys are needed. Set `GITHUB_TOKEN` to lift GitHub rate limits (the Actio
 
 ## Contributing
 
-The most valuable contributions are corrections: a missing website, a wrong segment, a company that should exist. See [CONTRIBUTING.md](CONTRIBUTING.md). Scoring is documented in [docs/METHODOLOGY.md](docs/METHODOLOGY.md), including what it cannot see.
+The most valuable contributions are corrections: a missing website, a wrong segment, a company that should exist. See [CONTRIBUTING.md](CONTRIBUTING.md). Scoring is documented in [docs/METHODOLOGY.md](docs/METHODOLOGY.md), including what it cannot see, and every data file in [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md).
 
 ## Sources and credit
 
