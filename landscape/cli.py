@@ -18,7 +18,7 @@ def _cmd_update(a) -> int:
     sources = set(a.sources.split(",")) if a.sources else None
     res = pipeline.update(do_discover=not a.no_discover, do_enrich=not a.no_enrich, sources=sources,
                           only=set(a.only.split(",")) if a.only else None, limit=a.limit, promote=not a.no_promote,
-                          write=not a.dry_run, max_age_hours=a.max_age_hours)
+                          write=not a.dry_run, max_age_hours=a.max_age_hours, force=a.force)
     b = res["bundle"]
     print(f"\nTop 10 of {b['stats']['companies']} tracked companies:")
     for c in b["companies"][:10]:
@@ -143,6 +143,7 @@ def main(argv: list[str] | None = None) -> int:
     u.add_argument("--only", help="comma list of company ids to enrich")
     u.add_argument("--limit", type=int, help="cap number of entities enriched (testing)")
     u.add_argument("--max-age-hours", type=float, default=0, help="skip entities enriched more recently than this (resume a run)")
+    u.add_argument("--force", action="store_true", help="ignore per-source refresh windows and refetch everything")
     u.add_argument("--dry-run", action="store_true", help="compute but do not write files")
     u.set_defaults(fn=_cmd_update)
 

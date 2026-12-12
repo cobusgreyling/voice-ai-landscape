@@ -28,7 +28,7 @@ def last_update_day(signals: dict) -> date | None:
 
 def update(*, do_discover: bool = True, do_enrich: bool = True, sources: set[str] | None = None, only: set[str] | None = None,
            limit: int | None = None, promote: bool = True, write: bool = True, day: date | None = None,
-           write_report: bool = True, max_age_hours: float = 0) -> dict:
+           write_report: bool = True, max_age_hours: float = 0, force: bool = False) -> dict:
     taxonomy, cfg = store.load_taxonomy(), store.load_scoring()
     companies, candidates, rejected = store.load_companies(), store.load_candidates(), store.load_rejected()
     signals = store.load_signals()
@@ -63,7 +63,8 @@ def update(*, do_discover: bool = True, do_enrich: bool = True, sources: set[str
         if limit:
             targets = targets[:limit]
         print(f"Enriching {len(targets)} entities…", file=sys.stderr)
-        signals, problems = enrich.enrich_all(targets, signals, sources, progress=_progress)
+        signals, problems = enrich.enrich_all(targets, signals, sources, progress=_progress,
+                                              refresh=None if force else cfg.get("refresh_hours"))
 
     tracked_ids = {c["id"] for c in companies}
     signals = {k: v for k, v in signals.items() if k in tracked_ids or k in {c["id"] for c in candidates}}

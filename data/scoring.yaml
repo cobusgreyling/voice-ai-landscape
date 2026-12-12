@@ -20,6 +20,16 @@ caps:
   funding_floor_usd: 500000
   funding_ceiling_usd: 3000000000
 
+# Hours a stored signal is reused before it is fetched again (0 = every run). Slow-moving sources are fetched
+# less often: the weekly job still refreshes everything, while manual re-runs in the same week skip the slow requests.
+# Use `python -m landscape update --force` to ignore these windows.
+refresh_hours:
+  news: 0
+  hn: 20
+  github: 20
+  funding: 144
+  web: 144
+
 news_mix: {d30: 0.65, d90: 0.35}
 
 kind_prior:               # how much distribution / balance sheet a company starts with

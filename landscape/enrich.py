@@ -5,6 +5,7 @@ import logging
 import re
 import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timedelta, timezone
 
 from . import classify, funding
 from .http import FetchError
@@ -47,10 +48,30 @@ class _Breaker:
             self.fails = 0 if ok else self.fails + 1
 
 
-def enrich_entity(entity: dict, previous: dict, sources: set[str], breakers: dict[str, _Breaker]) -> tuple[dict, list[str]]:
+def is_fresh(block: dict | None, max_age_hours: float, now: datetime | None = None) -> bool:
+    """True when a stored signal block was fetched within `max_age_hours` (0 means always refetch)."""
+    if not block or not max_age_hours or not block.get("fetched_at"):
+        return False
+    try:
+        fetched = datetime.fromisoformat(block["fetched_at"])
+    except ValueError:
+        return False
+    return (now or datetime.now(timezone.utc)) - fetched < timedelta(hours=max_age_hours)
+
+
+def enrich_entity(entity: dict, previous: dict, sources: set[str], breakers: dict[str, _Breaker],
+                  refresh: dict[str, float] | None = None) -> tuple[dict, list[str]]:
+    """Fetch the requested signal sources. Sources whose stored block is younger than `refresh[source]` hours are reused."""
     sig = dict(previous or {})
     errors: list[str] = []
     terms = match_terms(entity)
+    refresh = refresh or {}
+
+    def due(source: str, key: str | None = None) -> bool:
+        block = sig.get(key or source)
+        if key == "funding" and block and block.get("v") != FUNDING_VERSION:
+            return True
+        return source in sources and not is_fresh(block, refresh.get(source, 0))
 
     def guarded(name, fn):
         br = breakers[name]
@@ -66,14 +87,14 @@ def enrich_entity(entity: dict, previous: dict, sources: set[str], breakers: dic
             errors.append(f"{name}: {exc}"[:200])
             return None
 
-    if "news" in sources:
+    if due("news"):
         items = guarded("news", lambda: news.company_mentions(terms, 90))
         if items is not None:
             block = news.summarize(items)
             block["fetched_at"] = now_iso()
             sig["news"] = block
 
-    if "funding" in sources and entity.get("kind", "startup") in FUNDING_KINDS:
+    if "funding" in sources and entity.get("kind", "startup") in FUNDING_KINDS and due("funding", "funding"):
         def run_funding():
             q = "(" + " OR ".join(f'"{t}"' for t in terms[:3]) + ") (raises OR raised OR funding OR \"Series A\" OR seed OR \"Series B\")"
             items = news.search(q, 540)
@@ -96,19 +117,19 @@ def enrich_entity(entity: dict, previous: dict, sources: set[str], breakers: dic
             events = funding.dedupe_events(list(merged.values()))[:12]
             sig["funding"] = {"events": events, "fetched_at": now_iso(), "v": FUNDING_VERSION}
 
-    if "hn" in sources:
+    if due("hn"):
         block = guarded("hn", lambda: hn.company_attention(terms, entity.get("website"), 90))
         if block is not None:
             block["fetched_at"] = now_iso()
             sig["hn"] = block
 
-    if "github" in sources and entity.get("github"):
+    if entity.get("github") and due("github"):
         block = guarded("github", lambda: github.org_stats(entity["github"]))
         if block is not None:
             block["fetched_at"] = now_iso()
             sig["github"] = block
 
-    if "web" in sources and entity.get("website"):
+    if entity.get("website") and due("web"):
         block = web.probe(entity["website"], entity["name"])
         block["fetched_at"] = now_iso()
         if block.get("reachable") or not sig.get("web", {}).get("reachable"):
@@ -121,14 +142,14 @@ def enrich_entity(entity: dict, previous: dict, sources: set[str], breakers: dic
 
 
 def enrich_all(entities: list[dict], signals: dict, sources: set[str] | None = None, workers: int = 6,
-               progress=None) -> tuple[dict, dict[str, list[str]]]:
+               progress=None, refresh: dict[str, float] | None = None) -> tuple[dict, dict[str, list[str]]]:
     sources = sources or set(ALL_SOURCES)
     breakers = {s: _Breaker() for s in ALL_SOURCES}
     out = dict(signals)
     problems: dict[str, list[str]] = {}
     done = 0
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        futures = {pool.submit(enrich_entity, e, signals.get(e["id"], {}), sources, breakers): e for e in entities}
+        futures = {pool.submit(enrich_entity, e, signals.get(e["id"], {}), sources, breakers, refresh): e for e in entities}
         for fut in as_completed(futures):
             ent = futures[fut]
             try:
