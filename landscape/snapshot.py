@@ -19,7 +19,7 @@ def write(day: date, rows: list[dict], candidates: list[dict], funding_links: li
     payload = {
         "date": day.isoformat(),
         "companies": {r["id"]: {"rank": r["rank"], "score": r["score"], "tier": r["tier"]} for r in rows},
-        "candidates": [c["id"] for c in candidates],
+        "candidates": sorted(c["id"] for c in candidates),
         "funding_links": sorted(funding_links),
     }
     store.dump_json(paths.HISTORY / f"{day.isoformat()}.json", payload, indent=None)
