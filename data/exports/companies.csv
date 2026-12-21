@@ -1,196 +1,198 @@
 rank,name,score,tier,kind,segments,hot,maps,website,news_30d,news_90d,funding_usd,hn_points,gh_stars,rank_change,id
-1,ElevenLabs,82.2,Leader,scaleup,text-to-speech;speech-recognition;enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://elevenlabs.io,21,57,500000000.0,18,8184,0,elevenlabs
-2,OpenAI,77.7,Leader,modellab,speech-to-speech;reasoning-models;speech-recognition,False,dealroom-2026,https://openai.com,22,31,,1090,747614,1,openai
-3,Google,72.9,Leader,bigtech,speech-to-speech;reasoning-models;contact-centre-incumbents,False,dealroom-2026;superbryn-2026-12,https://cloud.google.com,7,13,,30,,3,google
-4,xAI,68.7,Leader,modellab,speech-to-speech,False,dealroom-2026,https://x.ai,11,36,,6,122495,0,xai
-5,Cohere,67.4,Leader,modellab,reasoning-models,False,dealroom-2026,https://cohere.com,9,9,,470,1829,-3,cohere
-6,Twilio,67.4,Leader,incumbent,telephony-transport,False,dealroom-2026,https://twilio.com,10,17,,15,14925,-1,twilio
-7,Salesforce,66.1,Leader,bigtech,contact-centre-incumbents,False,superbryn-2026-12,https://salesforce.com,7,29,,297,,1,salesforce
-8,Microsoft,63.9,Leader,bigtech,contact-centre-incumbents,False,superbryn-2026-12,https://microsoft.com,11,24,,201,,-1,microsoft
-9,Deepgram,57.4,Leader,scaleup,text-to-speech;speech-recognition,False,dealroom-2026,https://deepgram.com,3,12,130000000.0,2,2330,0,deepgram
-10,SoundHound AI,55.5,Leader,incumbent,enterprise-customer-service,False,superbryn-2026-12,https://soundhound.com,6,27,,0,,0,soundhound-ai
-11,NVIDIA,54.9,Leader,bigtech,speech-recognition,False,dealroom-2026,https://nvidia.com,4,8,,0,,0,nvidia
-12,Anthropic,53.4,Leader,modellab,reasoning-models,False,dealroom-2026,https://anthropic.com,3,4,,3838,727551,2,anthropic
-13,Amazon,53.0,Leader,bigtech,speech-to-speech;contact-centre-incumbents,False,dealroom-2026;superbryn-2026-12,https://aws.amazon.com,2,5,,0,,5,amazon
-14,Zoom,52.0,Leader,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://zoom.com,3,11,,0,,-2,zoom
-15,PolyAI,51.5,Leader,scaleup,enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://poly.ai,2,2,86000000.0,0,,0,polyai
-16,Five9,50.2,Leader,incumbent,contact-centre-incumbents,False,dealroom-2026;superbryn-2026-12,https://five9.com,2,4,,0,,1,five9
-17,RingCentral,49.2,Leader,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://ringcentral.com,3,4,,0,,-1,ringcentral
-18,LiveKit,48.5,Leader,scaleup,orchestration-runtime;audio-turn-detection,False,dealroom-2026,https://livekit.io,0,2,100000000.0,4,47884,1,livekit
-19,Sierra,47.5,Leader,scaleup,enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://sierra.ai,2,4,,0,,2,sierra
-20,Wispr,47.5,Contender,startup,speech-recognition,False,,https://wispr.ai,3,5,280000000.0,2,,6,wispr
-21,Gnani.ai,47.3,Contender,startup,india,True,dealroom-2026,https://gnani.ai,6,10,10000000.0,0,,-1,gnani-ai
-22,Genesys,47.2,Contender,incumbent,contact-centre-incumbents,False,dealroom-2026;superbryn-2026-12,https://genesys.com,1,2,,0,,0,genesys
-23,Assort Health,46.3,Contender,scaleup,healthcare-front-office,False,dealroom-2026;superbryn-2026-12,https://assorthealth.com,1,1,120000000.0,0,,0,assort-health
-24,Bland,46.2,Contender,startup,orchestration-runtime,False,dealroom-2026,https://bland.ai,5,5,50000000.0,0,,0,bland
-25,Speechmatics,46.0,Contender,scaleup,speech-recognition,False,dealroom-2026,https://speechmatics.com,2,3,,0,469,27,speechmatics
-26,Cresta,45.2,Contender,scaleup,enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://cresta.com,0,18,,0,,-13,cresta
-27,Sesame,44.3,Contender,startup,speech-to-speech,False,dealroom-2026,https://sesame.com,2,4,250000000.0,0,14836,7,sesame
-28,Hyro,43.8,Contender,scaleup,healthcare-front-office,False,dealroom-2026;superbryn-2026-12,https://hyro.ai,1,1,45000000.0,0,,0,hyro
-29,Telnyx,43.7,Contender,scaleup,telephony-transport,False,dealroom-2026,https://telnyx.com,1,1,,3,1550,0,telnyx
-30,SuperDial,42.6,Contender,startup,healthcare-revenue-cycle,True,dealroom-2026,https://superdial.com,3,3,15000000.0,0,,2,superdial
-31,Mistral AI,42.5,Contender,modellab,reasoning-models,False,dealroom-2026,https://mistral.ai,0,7,,0,11395,0,mistral-ai
-32,Vonage,42.5,Contender,incumbent,telephony-transport,False,dealroom-2026,https://vonage.com,0,2,,0,2768,1,vonage
-33,Inworld,41.2,Contender,startup,text-to-speech,False,dealroom-2026,https://inworld.ai,1,5,,0,1769,3,inworld
-34,Krisp,41.1,Contender,scaleup,audio-turn-detection,True,dealroom-2026,https://krisp.ai,0,5,,0,,5,krisp
-35,NiCE,41.1,Contender,incumbent,contact-centre-incumbents,False,dealroom-2026;superbryn-2026-12,https://nice.com,0,0,,0,,2,nice
-36,Dialpad,40.6,Contender,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://dialpad.com,1,2,,0,,2,dialpad
-37,AssemblyAI,40.5,Contender,scaleup,speech-recognition,False,dealroom-2026,https://assemblyai.com,0,3,,3,805,-12,assemblyai
-38,Vapi,40.3,Contender,scaleup,orchestration-runtime,False,dealroom-2026,https://vapi.ai,0,0,50000000.0,4,1118,2,vapi
-39,Pipecat,40.2,Contender,oss,orchestration-runtime;audio-turn-detection,False,dealroom-2026,https://pipecat.ai,0,6,,0,23041,2,pipecat
-40,Rime,40.0,Contender,startup,text-to-speech,True,dealroom-2026,https://rime.ai,0,5,24000000.0,0,85,2,rime
-41,3CLogic,39.8,Contender,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://3clogic.com,1,3,,0,,-11,3clogic
-42,Retell AI,39.3,Contender,startup,orchestration-runtime,True,dealroom-2026,https://retellai.com,0,4,,0,299,-15,retell-ai
-43,Kore.ai,38.8,Contender,scaleup,enterprise-customer-service,False,superbryn-2026-12,https://kore.ai,0,0,150000000.0,0,97,1,kore-ai
-44,Talkdesk,38.5,Contender,incumbent,contact-centre-incumbents,False,dealroom-2026;superbryn-2026-12,https://talkdesk.com,0,0,,0,,1,talkdesk
-45,Yellow.ai,38.4,Contender,scaleup,india;enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://yellow.ai,0,0,,0,,1,yellow-ai
-46,HappyRobot,38.3,Contender,scaleup,logistics-fleet,False,dealroom-2026,https://happyrobot.ai,0,1,150000000.0,0,,1,happyrobot
-47,Hippocratic AI,37.5,Contender,scaleup,patient-outreach,False,dealroom-2026,https://hippocraticai.com,0,2,126000000.0,0,,1,hippocratic-ai
-48,Elise AI,37.4,Contender,scaleup,real-estate,False,dealroom-2026,https://eliseai.com,0,0,350000000.0,0,,-5,elise-ai
-49,Bandwidth,37.1,Contender,incumbent,telephony-transport,False,dealroom-2026,https://bandwidth.com,0,0,,0,147,1,bandwidth
-50,SignalWire,36.9,Contender,scaleup,telephony-transport,False,dealroom-2026,https://signalwire.com,0,0,,0,5909,1,signalwire
-51,Coval,36.7,Contender,startup,evaluation-observability,True,dealroom-2026,https://coval.dev,0,0,28000000.0,0,146,-16,coval
-52,SquadStack,36.7,Contender,startup,india,False,dealroom-2026,https://squadstack.com,2,4,,0,,7,squadstack
-53,Decagon,36.3,Contender,scaleup,enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://decagon.ai,0,1,,0,,0,decagon
-54,Plivo,36.1,Contender,scaleup,telephony-transport,False,dealroom-2026,https://plivo.com,0,0,,0,2025,-5,plivo
-55,Parloa,35.8,Contender,scaleup,enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://parloa.com,0,0,,0,,-1,parloa
-56,Floatbot,35.1,Contender,startup,financial-collections;enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://floatbot.ai,0,0,,0,,-1,floatbot
-57,Canary Technologies,35.0,Contender,scaleup,legal-hospitality,False,superbryn-2026-12,https://canarytechnologies.com,0,0,80000000.0,0,,-1,canary-technologies
-58,Upfirst,35.0,Contender,startup,real-estate;legal-hospitality,False,dealroom-2026,https://upfirst.ai,1,1,,0,,39,upfirst
-59,Notable,34.1,Emerging,scaleup,healthcare-front-office,False,dealroom-2026;superbryn-2026-12,https://notablehealth.com,0,0,,0,,1,notable
-60,Replicant,34.1,Emerging,scaleup,enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://replicant.com,0,0,,0,,1,replicant
-61,Artera,34.0,Emerging,scaleup,healthcare-front-office,False,superbryn-2026-12,https://artera.io,1,1,,0,,2,artera
-62,Suki,34.0,Emerging,scaleup,ambient-documentation,False,dealroom-2026,https://suki.ai,1,1,,0,,3,suki
-63,Zendesk,33.6,Emerging,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://zendesk.com,0,0,,0,,3,zendesk
-64,Cartesia,33.0,Emerging,startup,text-to-speech,False,dealroom-2026,https://cartesia.ai,0,1,,0,920,3,cartesia
-65,Cisco Webex,32.9,Emerging,bigtech,contact-centre-incumbents,False,superbryn-2026-12,https://webex.com,1,1,,0,,3,cisco-webex
-66,Kyutai,32.6,Emerging,oss,speech-to-speech,False,dealroom-2026,https://kyutai.org,0,0,,3,30755,3,kyutai
-67,Intercom,32.4,Emerging,scaleup,enterprise-customer-service,False,maintainers,https://intercom.com,1,3,,0,,-10,intercom
-68,boost.ai,32.3,Emerging,scaleup,enterprise-customer-service,False,superbryn-2026-12,https://boost.ai,0,5,,0,,6,boost-ai
-69,Ringg AI,32.3,Emerging,startup,enterprise-customer-service,False,,https://ringg.ai,1,1,15000000.0,0,,1,ringg-ai
-70,Silero,32.3,Emerging,oss,audio-turn-detection,False,dealroom-2026,https://silero.ai,0,0,,0,17746,1,silero
-71,Corti,32.2,Emerging,scaleup,ambient-documentation,False,dealroom-2026,https://corti.ai,0,0,,0,263,1,corti
-72,Modulate,32.2,Emerging,startup,horizontal-voice-agents,False,,https://modulate.ai,0,7,25000000.0,1,,4,modulate
+1,Google,89.8,Leader,bigtech,speech-to-speech;reasoning-models;contact-centre-incumbents,False,dealroom-2026;superbryn-2026-12,https://cloud.google.com,32,37,,30,,2,google
+2,OpenAI,80.7,Leader,modellab,speech-to-speech;reasoning-models;speech-recognition,False,dealroom-2026,https://openai.com,38,45,,1090,733728,0,openai
+3,ElevenLabs,78.8,Leader,scaleup,text-to-speech;speech-recognition;enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://elevenlabs.io,11,52,500000000.0,18,8222,-2,elevenlabs
+4,xAI,73.0,Leader,modellab,speech-to-speech,False,dealroom-2026,https://x.ai,21,40,,6,122750,0,xai
+5,Cohere,72.9,Leader,modellab,reasoning-models,False,dealroom-2026,https://cohere.com,17,17,,454,1828,0,cohere
+6,Anthropic,71.0,Leader,modellab,reasoning-models,False,dealroom-2026,https://anthropic.com,26,28,,3595,762042,6,anthropic
+7,Microsoft,67.2,Leader,bigtech,contact-centre-incumbents,False,superbryn-2026-12,https://microsoft.com,16,30,,201,,1,microsoft
+8,Salesforce,60.9,Leader,bigtech,contact-centre-incumbents,False,superbryn-2026-12,https://salesforce.com,6,23,,12,,-1,salesforce
+9,Twilio,60.0,Leader,incumbent,telephony-transport,False,dealroom-2026,https://twilio.com,3,13,,15,14928,-3,twilio
+10,NVIDIA,56.3,Leader,bigtech,speech-recognition,False,dealroom-2026,https://nvidia.com,5,8,,0,,1,nvidia
+11,PolyAI,55.8,Leader,scaleup,enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://poly.ai,4,4,86000000.0,0,,4,polyai
+12,Deepgram,53.9,Leader,scaleup,text-to-speech;speech-recognition,False,dealroom-2026,https://deepgram.com,1,13,130000000.0,2,2332,-3,deepgram
+13,Zoom,53.9,Leader,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://zoom.com,4,12,,0,,1,zoom
+14,SoundHound AI,53.8,Leader,incumbent,enterprise-customer-service,False,superbryn-2026-12,https://soundhound.com,5,23,,0,,-4,soundhound-ai
+15,RingCentral,53.3,Leader,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://ringcentral.com,5,6,,0,,2,ringcentral
+16,Sierra,50.8,Leader,scaleup,enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://sierra.ai,3,6,,0,,3,sierra
+17,Mistral AI,50.4,Leader,modellab,reasoning-models,False,dealroom-2026,https://mistral.ai,2,9,,0,11473,14,mistral-ai
+18,LiveKit,48.8,Leader,scaleup,orchestration-runtime;audio-turn-detection,False,dealroom-2026,https://livekit.io,0,2,100000000.0,6,48372,0,livekit
+19,Wispr,48.2,Leader,startup,speech-recognition,False,,https://wispr.ai,3,7,280000000.0,2,,1,wispr
+20,Five9,46.5,Contender,incumbent,contact-centre-incumbents,False,dealroom-2026;superbryn-2026-12,https://five9.com,1,3,,0,,-4,five9
+21,Assort Health,46.3,Contender,scaleup,healthcare-front-office,False,dealroom-2026;superbryn-2026-12,https://assorthealth.com,1,1,120000000.0,0,,2,assort-health
+22,Sesame,46.2,Contender,startup,speech-to-speech,False,dealroom-2026,https://sesame.com,3,5,250000000.0,0,14832,5,sesame
+23,Talkdesk,46.0,Contender,incumbent,contact-centre-incumbents,False,dealroom-2026;superbryn-2026-12,https://talkdesk.com,1,1,,0,,21,talkdesk
+24,Meta,45.7,Contender,bigtech,reasoning-models,False,dealroom-2026,https://about.meta.com,10,12,,1,,54,meta
+25,Telnyx,44.9,Contender,scaleup,telephony-transport,False,dealroom-2026,https://telnyx.com,1,2,,3,1554,4,telnyx
+26,Gnani.ai,44.8,Contender,startup,india,True,dealroom-2026,https://gnani.ai,3,14,10000000.0,0,,-5,gnani-ai
+27,Dialpad,44.6,Contender,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://dialpad.com,2,3,,0,,9,dialpad
+28,Parloa,44.6,Contender,scaleup,enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://parloa.com,0,0,350000000.0,0,,27,parloa
+29,Cresta,44.4,Contender,scaleup,enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://cresta.com,0,14,,0,,-3,cresta
+30,Amazon,44.1,Contender,bigtech,speech-to-speech;contact-centre-incumbents,False,dealroom-2026;superbryn-2026-12,https://aws.amazon.com,0,4,,0,,-17,amazon
+31,Rime,43.2,Contender,startup,text-to-speech,True,dealroom-2026,https://rime.ai,1,4,24000000.0,0,85,9,rime
+32,Speechmatics,42.5,Contender,scaleup,speech-recognition,False,dealroom-2026,https://speechmatics.com,1,2,,0,469,-7,speechmatics
+33,Vonage,42.5,Contender,incumbent,telephony-transport,False,dealroom-2026,https://vonage.com,0,2,,0,2769,-1,vonage
+34,Genesys,42.0,Contender,incumbent,contact-centre-incumbents,False,dealroom-2026;superbryn-2026-12,https://genesys.com,0,2,,0,,-12,genesys
+35,Inworld,41.2,Contender,startup,text-to-speech,False,dealroom-2026,https://inworld.ai,1,5,,0,1789,-2,inworld
+36,NiCE,41.1,Contender,incumbent,contact-centre-incumbents,False,dealroom-2026;superbryn-2026-12,https://nice.com,0,0,,0,,-1,nice
+37,AssemblyAI,40.5,Contender,scaleup,speech-recognition,False,dealroom-2026,https://assemblyai.com,0,3,,3,808,0,assemblyai
+38,Krisp,40.5,Contender,scaleup,audio-turn-detection,True,dealroom-2026,https://krisp.ai,0,4,,0,,-4,krisp
+39,Pipecat,40.5,Contender,oss,orchestration-runtime;audio-turn-detection,False,dealroom-2026,https://pipecat.ai,0,7,,0,23270,0,pipecat
+40,Vapi,40.3,Contender,scaleup,orchestration-runtime,False,dealroom-2026,https://vapi.ai,0,0,50000000.0,4,1119,-2,vapi
+41,SuperDial,40.2,Contender,startup,healthcare-revenue-cycle,True,dealroom-2026,https://superdial.com,1,2,38500000.0,0,,-11,superdial
+42,Cartesia,40.1,Contender,startup,text-to-speech,False,dealroom-2026,https://cartesia.ai,1,4,,0,921,22,cartesia
+43,Bland,39.7,Contender,startup,orchestration-runtime,False,dealroom-2026,https://bland.ai,1,5,50000000.0,0,,-19,bland
+44,Retell AI,39.3,Contender,startup,orchestration-runtime,True,dealroom-2026,https://retellai.com,0,4,,0,299,-2,retell-ai
+45,Kore.ai,38.8,Contender,scaleup,enterprise-customer-service,False,superbryn-2026-12,https://kore.ai,0,0,150000000.0,0,97,-2,kore-ai
+46,Yellow.ai,38.4,Contender,scaleup,india;enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://yellow.ai,0,0,,0,,-1,yellow-ai
+47,Hyro,38.0,Contender,scaleup,healthcare-front-office,False,dealroom-2026;superbryn-2026-12,https://hyro.ai,0,0,45000000.0,0,,-19,hyro
+48,Decagon,37.6,Contender,scaleup,enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://decagon.ai,0,2,,0,,5,decagon
+49,boost.ai,37.5,Contender,scaleup,enterprise-customer-service,False,superbryn-2026-12,https://boost.ai,1,5,,0,,19,boost-ai
+50,Elise AI,37.4,Contender,scaleup,real-estate,False,dealroom-2026,https://eliseai.com,0,0,350000000.0,0,,-2,elise-ai
+51,Bandwidth,37.1,Contender,incumbent,telephony-transport,False,dealroom-2026,https://bandwidth.com,0,0,,0,146,-2,bandwidth
+52,SignalWire,36.9,Contender,scaleup,telephony-transport,False,dealroom-2026,https://signalwire.com,0,0,,0,5924,-2,signalwire
+53,Coval,36.7,Contender,startup,evaluation-observability,True,dealroom-2026,https://coval.dev,0,0,28000000.0,0,143,-2,coval
+54,HappyRobot,36.6,Contender,scaleup,logistics-fleet,False,dealroom-2026,https://happyrobot.ai,0,0,150000000.0,0,,-8,happyrobot
+55,Hippocratic AI,36.5,Contender,scaleup,patient-outreach,False,dealroom-2026,https://hippocraticai.com,0,1,126000000.0,0,,-8,hippocratic-ai
+56,Upfirst,36.3,Contender,startup,real-estate;legal-hospitality,False,dealroom-2026,https://upfirst.ai,1,2,,0,,2,upfirst
+57,Plivo,36.1,Contender,scaleup,telephony-transport,False,dealroom-2026,https://plivo.com,0,0,,0,2023,-3,plivo
+58,Floatbot,35.1,Contender,startup,financial-collections;enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://floatbot.ai,0,0,,0,,-2,floatbot
+59,Canary Technologies,35.0,Contender,scaleup,legal-hospitality,False,superbryn-2026-12,https://canarytechnologies.com,0,0,80000000.0,0,,-2,canary-technologies
+60,Corti,34.4,Emerging,scaleup,ambient-documentation,False,dealroom-2026,https://corti.ai,0,0,,0,263,11,corti
+61,SquadStack,34.2,Emerging,startup,india,False,dealroom-2026,https://squadstack.com,1,5,,0,,-9,squadstack
+62,Notable,34.1,Emerging,scaleup,healthcare-front-office,False,dealroom-2026;superbryn-2026-12,https://notablehealth.com,0,0,,0,,-3,notable
+63,Replicant,34.1,Emerging,scaleup,enterprise-customer-service,False,dealroom-2026;superbryn-2026-12,https://replicant.com,0,0,,0,,-3,replicant
+64,Artera,34.0,Emerging,scaleup,healthcare-front-office,False,superbryn-2026-12,https://artera.io,1,1,,0,,-3,artera
+65,Strada,34.0,Emerging,startup,insurance,True,dealroom-2026;superbryn-2026-12,,1,1,,0,,45,strada
+66,3CLogic,33.6,Emerging,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://3clogic.com,0,2,,0,,-25,3clogic
+67,Zendesk,33.6,Emerging,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://zendesk.com,0,0,,0,,-4,zendesk
+68,ServiceNow,33.3,Emerging,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://www.servicenow.com,1,2,,2,,96,servicenow
+69,Kyutai,32.6,Emerging,oss,speech-to-speech,False,dealroom-2026,https://kyutai.org,0,0,,3,30933,-3,kyutai
+70,Ambience,32.5,Emerging,scaleup,ambient-documentation,False,dealroom-2026,https://ambiencehealthcare.com,0,0,243000000.0,0,,66,ambience
+71,Ringg AI,32.3,Emerging,startup,enterprise-customer-service,False,,https://ringg.ai,1,1,15000000.0,0,,-2,ringg-ai
+72,Silero,32.3,Emerging,oss,audio-turn-detection,False,dealroom-2026,https://silero.ai,0,0,,0,17800,-2,silero
 73,RateGain,31.9,Emerging,incumbent,legal-hospitality,False,superbryn-2026-12,https://rategain.com,0,0,,0,,0,rategain
-74,Sprinklr,31.9,Emerging,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://sprinklr.com,0,0,,0,,-12,sprinklr
-75,Skit.ai,31.6,Emerging,startup,financial-collections;india,False,dealroom-2026;superbryn-2026-12,https://skit.ai,0,0,,0,,0,skit-ai
-76,Elbic,31.5,Emerging,startup,horizontal-voice-agents,False,,https://elbic.com,2,2,3000000.0,0,,-12,elbic
-77,Picovoice,31.4,Emerging,startup,audio-turn-detection,False,dealroom-2026,https://picovoice.ai,0,0,,0,9635,0,picovoice
-78,Meta,30.8,Emerging,bigtech,reasoning-models,False,dealroom-2026,https://about.meta.com,1,6,,1,,-20,meta
-79,Synthflow,30.6,Emerging,startup,orchestration-runtime,False,dealroom-2026,https://synthflow.ai,0,1,20000000.0,0,,-1,synthflow
-80,Content Guru,30.1,Emerging,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://contentguru.com,0,0,,0,,-1,content-guru
-81,Domu,30.1,Emerging,startup,financial-collections,True,dealroom-2026;superbryn-2026-12,https://domu.ai,0,0,,0,,-1,domu
-82,Loman.ai,29.2,Emerging,startup,restaurants-qsr;legal-hospitality,True,dealroom-2026,https://loman.ai,0,0,3500000.0,0,,-1,loman-ai
-83,Tuner,29.2,Emerging,startup,horizontal-voice-agents,False,,https://usetuner.ai,2,3,1500000.0,0,,35,tuner
-84,Liberate,29.1,Emerging,startup,insurance,False,dealroom-2026;superbryn-2026-12,https://liberate.ai,0,0,,0,,-2,liberate
-85,Cekura,29.0,Emerging,startup,evaluation-observability,False,dealroom-2026,https://cekura.ai,0,1,2400000.0,82,,-2,cekura
-86,Slang.ai,29.0,Emerging,startup,restaurants-qsr,False,dealroom-2026,https://slang.ai,0,0,36000000.0,0,,-2,slang-ai
-87,Avoca,28.9,Emerging,startup,home-services,False,dealroom-2026,https://avoca.ai,0,0,125000000.0,0,,-2,avoca
-88,Sela,28.7,Emerging,startup,horizontal-voice-agents,False,,https://sela.io,0,2,21000000.0,0,,-2,sela
-89,Alta,28.6,Emerging,startup,sales-enablement,True,dealroom-2026,https://altahq.com,0,0,,0,,-2,alta
-90,HeyMilo,28.6,Emerging,startup,recruiting-screening,True,dealroom-2026,https://heymilo.ai,0,0,,0,,-2,heymilo
-91,Maxim AI,28.5,Emerging,startup,evaluation-observability,False,dealroom-2026,https://getmaxim.ai,0,0,,0,10503,-2,maxim-ai
-92,ASAPP,28.3,Emerging,scaleup,enterprise-customer-service,False,superbryn-2026-12,https://asapp.com,0,0,,0,,-2,asapp
-93,CallHippo,28.3,Emerging,scaleup,sales-enablement,False,dealroom-2026,https://callhippo.com,0,0,,0,,-2,callhippo
-94,Gladly,28.3,Emerging,scaleup,retail-ecommerce,False,superbryn-2026-12,https://gladly.com,0,0,,0,,-2,gladly
-95,Glia,28.3,Emerging,scaleup,banking-credit-unions,False,superbryn-2026-12,https://glia.com,0,0,,0,,-2,glia
-96,Nabla,28.3,Emerging,scaleup,ambient-documentation,False,dealroom-2026,https://nabla.com,0,0,,0,,-2,nabla
-97,Omilia,27.8,Emerging,scaleup,enterprise-customer-service,False,superbryn-2026-12,https://omilia.com,0,0,67000000.0,0,,-2,omilia
-98,micro1,27.7,Emerging,startup,recruiting-screening,False,dealroom-2026,https://micro1.ai,0,0,100000000.0,4,,-2,micro1
-99,Eltropy,27.2,Emerging,scaleup,banking-credit-unions,False,superbryn-2026-12,https://eltropy.com,1,1,,0,,-1,eltropy
-100,Rosie,26.9,Emerging,startup,home-services,True,dealroom-2026,https://heyrosie.com,0,0,,0,,-1,rosie
-101,Sameday AI,26.9,Emerging,startup,home-services,True,dealroom-2026,https://sameday.ai,0,0,,0,,-1,sameday-ai
-102,Entrata,26.7,Emerging,incumbent,real-estate,False,dealroom-2026,https://entrata.com,0,0,,0,,-1,entrata
-103,Haptik,26.6,Emerging,scaleup,india,False,dealroom-2026,https://haptik.ai,0,0,,0,,-1,haptik
-104,Observe.AI,26.6,Emerging,scaleup,enterprise-customer-service,False,superbryn-2026-12,https://observe.ai,0,0,,0,,-1,observe-ai
-105,Backbase,26.2,Emerging,scaleup,banking-credit-unions,False,superbryn-2026-12,https://backbase.com,0,1,,0,,-1,backbase
-106,FleetWorks,26.0,Emerging,startup,logistics-fleet,True,dealroom-2026,https://fleetworks.ai,0,0,17000000.0,0,,-1,fleetworks
-107,Sonant AI,25.2,Emerging,startup,insurance,True,dealroom-2026,https://sonant.ai,0,0,,0,,-1,sonant-ai
-108,Regal,25.0,Emerging,startup,enterprise-customer-service,False,superbryn-2026-12,https://regal.ai,0,0,,0,,-1,regal
-109,Roark,25.0,Emerging,startup,evaluation-observability,False,dealroom-2026,https://roark.ai,0,0,,0,,-1,roark
-110,Strada,25.0,Emerging,startup,insurance,True,dealroom-2026;superbryn-2026-12,,0,0,,0,,-1,strada
-111,Kustomer,24.9,Emerging,scaleup,retail-ecommerce,False,superbryn-2026-12,https://kustomer.com,0,0,,0,,-1,kustomer
-112,SpinSci,24.9,Emerging,scaleup,healthcare-front-office,False,superbryn-2026-12,https://spinsci.com,0,0,,0,,-1,spinsci
-113,Zeus,24.9,Emerging,startup,horizontal-voice-agents,False,,https://thunderphone.com/blog/introducing-zeus,0,1,,3,,-1,zeus
-114,Cyara,24.0,Emerging,scaleup,evaluation-observability,False,dealroom-2026,https://cyara.com,0,0,,0,,0,cyara
-115,Salient,23.9,Emerging,startup,financial-collections,False,dealroom-2026;superbryn-2026-12,https://salient.com,0,0,,0,,0,salient
-116,Hamming,23.3,Emerging,startup,evaluation-observability,False,dealroom-2026,https://hamming.ai,0,0,,0,,0,hamming
-117,Zowie,23.3,Emerging,startup,enterprise-customer-service,False,superbryn-2026-12,https://zowie.ai,0,0,,0,,0,zowie
-118,Outbound AI,22.2,Emerging,startup,healthcare-revenue-cycle,False,dealroom-2026,https://www.outboundai.com,1,1,,0,,1,outbound-ai
-119,Apriora,21.8,Emerging,startup,recruiting-screening,True,dealroom-2026,https://apriora.ai,0,0,,0,,1,apriora
-120,11x,21.6,Emerging,startup,sales-enablement,False,dealroom-2026,https://11x.ai,0,0,,0,,1,11x
-121,Alpharun,21.6,Emerging,startup,recruiting-screening,False,dealroom-2026,https://alpharun.com,0,0,,0,,1,alpharun
-122,Arini,21.6,Emerging,startup,healthcare-front-office,False,dealroom-2026,https://arini.ai,0,0,,0,,1,arini
-123,Assured,21.6,Emerging,startup,insurance,False,superbryn-2026-12,https://www.assured.com,0,0,,0,,1,assured
-124,Brooke.ai,21.6,Emerging,startup,auto-dealerships,False,dealroom-2026,https://brooke.ai,0,0,,0,,1,brooke-ai
-125,Consio,21.6,Emerging,startup,retail-ecommerce,False,superbryn-2026-12,https://consio.ai,0,0,,0,,1,consio
-126,Dialzara,21.6,Emerging,startup,home-services,False,dealroom-2026,https://dialzara.com,0,0,,0,,1,dialzara
-127,Goodcall,21.6,Watch,startup,home-services,False,dealroom-2026,https://goodcall.com,0,0,,0,,1,goodcall
-128,Insured.io,21.6,Watch,startup,insurance,False,superbryn-2026-12,https://insured.io,0,0,,0,,1,insured-io
-129,Interface.ai,21.6,Watch,startup,banking-credit-unions,False,superbryn-2026-12,https://interface.ai,0,0,,0,,1,interface-ai
-130,Numa,21.6,Watch,startup,auto-dealerships,False,dealroom-2026,https://numa.com,0,0,,0,,1,numa
-131,Posh,21.6,Watch,startup,banking-credit-unions,False,superbryn-2026-12,https://posh.ai,0,0,,0,,1,posh
-132,SYNQ3,21.6,Watch,startup,restaurants-qsr,False,dealroom-2026,https://synq3.com,0,0,,0,,1,synq3
-133,Vogent,21.6,Watch,startup,sales-enablement,False,dealroom-2026,https://vogent.ai,0,0,,0,,1,vogent
-134,Yuma.ai,21.6,Watch,startup,retail-ecommerce,False,superbryn-2026-12,https://yuma.ai,0,0,,0,,1,yuma-ai
-135,Abridge,21.4,Watch,scaleup,ambient-documentation,False,dealroom-2026,https://abridge.com,0,0,,0,,1,abridge
-136,Ambience,21.4,Watch,scaleup,ambient-documentation,False,dealroom-2026,https://ambiencehealthcare.com,0,0,,0,,1,ambience
-137,HTS,21.4,Watch,scaleup,legal-hospitality,False,superbryn-2026-12,https://hopper.com,0,0,,0,,1,hts
-138,Rezora IO,21.1,Watch,startup,home-services,False,,https://rezora.io/,0,0,,0,,1,rezora-io
-139,Speko,21.1,Watch,startup,orchestration-runtime,False,,https://speko.com,0,0,,0,,1,speko
-140,Brisvox,20.7,Watch,startup,horizontal-voice-agents,False,,https://brisvox.com,0,0,,2,,1,brisvox
-141,Further AI,20.1,Watch,startup,insurance,True,dealroom-2026,https://furtherai.com,0,0,,0,,1,further-ai
-142,antimattr,19.9,Watch,startup,horizontal-voice-agents,False,,https://www.antimattr.one/project-mnemosyne,0,1,,0,,1,antimattr
-143,Caseflood.ai,19.9,Watch,startup,legal-hospitality,False,dealroom-2026,https://caseflood.ai,0,0,,0,,1,caseflood-ai
-144,CollectWise,19.9,Watch,startup,financial-collections,False,dealroom-2026,https://collectwise.com,0,0,,0,,1,collectwise
-145,Kea,19.9,Watch,startup,restaurants-qsr,False,dealroom-2026,https://kea.ai,0,0,,0,,1,kea
-146,Marr Labs,19.9,Watch,startup,financial-collections,False,dealroom-2026,https://marrlabs.com,0,0,,0,,1,marr-labs
-147,Simbie AI,19.9,Watch,startup,healthcare-front-office,False,dealroom-2026,https://simbie.ai,0,0,,0,,1,simbie-ai
-148,Ada,19.7,Watch,scaleup,enterprise-customer-service,False,superbryn-2026-12,https://ada.cx,0,0,,0,,1,ada
-149,Infinitus,19.7,Watch,scaleup,healthcare-revenue-cycle,False,dealroom-2026,https://infinitus.ai,0,0,,0,,1,infinitus
-150,DeepMark,19.4,Watch,startup,horizontal-voice-agents,False,,https://www.deepmark.me,0,0,,0,,1,deepmark
-151,HelloPatient,19.0,Watch,startup,healthcare-front-office,False,superbryn-2026-12,https://hellopatient.com,0,0,,0,,1,hellopatient
-152,Prepared,19.0,Watch,startup,government-emergency,False,dealroom-2026,https://prepared911.com,0,0,,0,,1,prepared
-153,Prodigal,19.0,Watch,startup,financial-collections,False,superbryn-2026-12,https://prodigaltech.com,0,0,,0,,1,prodigal
-154,Tennr,19.0,Watch,startup,healthcare-revenue-cycle,False,dealroom-2026,https://tennr.com,0,0,,0,,1,tennr
-155,Terrakotta,19.0,Watch,startup,real-estate,False,dealroom-2026,https://terrakotta.ai,0,0,,0,,1,terrakotta
-156,Aurelian,18.8,Watch,startup,government-emergency,True,dealroom-2026,https://aurelian.ai,0,0,14000000.0,0,,1,aurelian
-157,Raven,18.6,Watch,startup,horizontal-voice-agents,False,,https://ravenphone.com,0,2,,0,,-44,raven
-158,Artisan,18.1,Watch,startup,sales-enablement,False,dealroom-2026,https://artisan.co,0,0,,0,,0,artisan
-159,Colleen.ai,18.1,Watch,startup,real-estate,False,dealroom-2026,https://colleen.ai,0,0,,0,,0,colleen-ai
-160,Talking Computers,17.7,Watch,startup,horizontal-voice-agents,False,,https://talkingcomputers.ai,0,0,,0,,0,talking-computers
-161,Netic AI,17.3,Watch,startup,home-services,False,dealroom-2026,https://netic.ai,0,0,,0,,0,netic-ai
-162,Dextr AI,16.7,Watch,startup,legal-hospitality,False,superbryn-2026-12,,0,1,6700000.0,0,,0,dextr-ai
-163,Air,16.4,Watch,startup,sales-enablement,False,dealroom-2026,https://air.ai,0,0,,0,,0,air
-164,ServiceNow,16.4,Watch,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://www.servicenow.com,0,0,,0,,0,servicenow
-165,Clarion,15.9,Watch,startup,healthcare-front-office,True,dealroom-2026,,0,0,,0,,0,clarion
-166,Dealer PAM,15.9,Watch,startup,auto-dealerships,True,dealroom-2026,,0,0,,0,,0,dealer-pam
-167,Toma,15.9,Watch,startup,auto-dealerships,True,dealroom-2026,,0,0,,0,,0,toma
-168,Commbox,14.7,Watch,startup,enterprise-customer-service,False,superbryn-2026-12,https://commbox.io,0,0,,0,,0,commbox
-169,Delfino AI,14.7,Watch,startup,healthcare-revenue-cycle,False,dealroom-2026,https://delfino.ai,0,0,,0,,0,delfino-ai
-170,DigitalGenius,14.7,Watch,startup,retail-ecommerce,False,superbryn-2026-12,https://digitalgenius.com,0,0,,0,,0,digitalgenius
-171,Host.AI,14.7,Watch,startup,legal-hospitality,False,dealroom-2026,https://host.ai,0,0,,0,,0,host-ai
-172,OfOne,14.7,Watch,startup,restaurants-qsr,False,dealroom-2026,https://www.ofone.ai,0,0,,0,,0,ofone
-173,Verloop.io,14.7,Watch,startup,india,False,dealroom-2026,https://verloop.io,0,0,,0,,0,verloop-io
-174,careCycle,12.1,Watch,startup,patient-outreach,False,dealroom-2026,,0,1,,0,,0,carecycle
-175,Code Four,9.5,Watch,startup,government-emergency,False,dealroom-2026,,0,0,,0,,0,code-four
-176,D3x,9.5,Watch,startup,legal-hospitality,False,dealroom-2026,,0,0,,0,,0,d3x
-177,DispatchAI,9.5,Watch,startup,government-emergency,False,dealroom-2026,,0,0,,0,,0,dispatchai
-178,Flip,9.5,Watch,startup,enterprise-customer-service,False,superbryn-2026-12,,0,0,,0,,0,flip
-179,Fuse,9.5,Watch,startup,healthcare-revenue-cycle,False,dealroom-2026,,0,0,,0,,0,fuse
-180,HouseWhisperer,9.5,Watch,startup,real-estate,False,dealroom-2026,,0,0,,0,,0,housewhisperer
-181,Hyper,9.5,Watch,startup,government-emergency,False,dealroom-2026,,0,0,,0,,0,hyper
-182,Infer,9.5,Watch,startup,insurance,False,dealroom-2026,,0,0,,0,,0,infer
-183,LoadPartner,9.5,Watch,startup,logistics-fleet,False,dealroom-2026,,0,0,,0,,0,loadpartner
-184,MedicareVox,9.5,Watch,startup,insurance,False,dealroom-2026,,0,0,,0,,0,medicarevox
-185,OMI,9.5,Watch,startup,patient-outreach,False,dealroom-2026,,0,0,,0,,0,omi
-186,Pear,9.5,Watch,startup,patient-outreach,False,dealroom-2026,,0,0,,0,,0,pear
-187,Play.AI,9.5,Watch,startup,text-to-speech,False,dealroom-2026,,0,0,,0,,0,play-ai
-188,Qualifi,9.5,Watch,startup,recruiting-screening,False,dealroom-2026,,0,0,,0,,0,qualifi
-189,Reservations,9.5,Watch,startup,legal-hospitality,False,superbryn-2026-12,,0,0,,0,,0,reservations
-190,Sandra,9.5,Watch,startup,auto-dealerships,False,dealroom-2026,,0,0,,0,,0,sandra
-191,Stella Automotive,9.5,Watch,startup,auto-dealerships,False,dealroom-2026,,0,0,,0,,0,stella-automotive
-192,StrideQ,9.5,Watch,startup,restaurants-qsr,False,dealroom-2026,,0,0,,0,,0,strideq
-193,Veritus,9.5,Watch,startup,financial-collections,False,superbryn-2026-12,,0,0,,0,,0,veritus
-194,Wayfaster,9.5,Watch,startup,recruiting-screening,False,dealroom-2026,,0,0,,0,,0,wayfaster
-195,Legal27,7.9,Watch,startup,legal-hospitality,False,dealroom-2026,https://legal27.com,0,0,,0,,0,legal27
+74,Sprinklr,31.9,Emerging,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://sprinklr.com,0,0,,0,,0,sprinklr
+75,Sela,31.8,Emerging,startup,horizontal-voice-agents,False,,https://sela.io,1,1,21000000.0,0,,13,sela
+76,Skit.ai,31.6,Emerging,startup,financial-collections;india,False,dealroom-2026;superbryn-2026-12,https://skit.ai,0,0,,0,,-1,skit-ai
+77,Elbic,31.5,Emerging,startup,horizontal-voice-agents,False,,https://elbic.com,2,2,3000000.0,0,,-1,elbic
+78,Picovoice,31.4,Emerging,startup,audio-turn-detection,False,dealroom-2026,https://picovoice.ai,0,0,,0,9639,-1,picovoice
+79,Modulate,31.3,Emerging,startup,horizontal-voice-agents,False,,https://modulate.ai,0,6,25000000.0,0,,-7,modulate
+80,Avoca,30.9,Emerging,startup,home-services,False,dealroom-2026,https://avoca.ai,0,0,125000000.0,0,,7,avoca
+81,Synthflow,30.6,Emerging,startup,orchestration-runtime,False,dealroom-2026,https://synthflow.ai,0,1,20000000.0,0,,-2,synthflow
+82,Content Guru,30.1,Emerging,incumbent,contact-centre-incumbents,False,superbryn-2026-12,https://contentguru.com,0,0,,0,,-2,content-guru
+83,Domu,30.1,Emerging,startup,financial-collections,True,dealroom-2026;superbryn-2026-12,https://domu.ai,0,0,,0,,-2,domu
+84,Loman.ai,29.2,Emerging,startup,restaurants-qsr;legal-hospitality,True,dealroom-2026,https://loman.ai,0,0,3500000.0,0,,-2,loman-ai
+85,Liberate,29.1,Emerging,startup,insurance,False,dealroom-2026;superbryn-2026-12,https://liberate.ai,0,0,,0,,-1,liberate
+86,Slang.ai,29.0,Emerging,startup,restaurants-qsr,False,dealroom-2026,https://slang.ai,0,0,36000000.0,0,,0,slang-ai
+87,Vogent,29.0,Emerging,startup,sales-enablement,False,dealroom-2026,https://vogent.ai,1,1,,0,,46,vogent
+88,Observe.AI,28.8,Emerging,scaleup,enterprise-customer-service,False,superbryn-2026-12,https://observe.ai,0,1,,0,,16,observe-ai
+89,Suki,28.8,Emerging,scaleup,ambient-documentation,False,dealroom-2026,https://suki.ai,0,1,,0,,-27,suki
+90,Alta,28.6,Emerging,startup,sales-enablement,True,dealroom-2026,https://altahq.com,0,0,,0,,-1,alta
+91,HeyMilo,28.6,Emerging,startup,recruiting-screening,True,dealroom-2026,https://heymilo.ai,0,0,,0,,-1,heymilo
+92,Maxim AI,28.5,Emerging,startup,evaluation-observability,False,dealroom-2026,https://getmaxim.ai,0,0,,0,10648,-1,maxim-ai
+93,Tuner,28.4,Emerging,startup,horizontal-voice-agents,False,,https://usetuner.ai,2,2,1500000.0,0,,-10,tuner
+94,ASAPP,28.3,Emerging,scaleup,enterprise-customer-service,False,superbryn-2026-12,https://asapp.com,0,0,,0,,-2,asapp
+95,CallHippo,28.3,Emerging,scaleup,sales-enablement,False,dealroom-2026,https://callhippo.com,0,0,,0,,-2,callhippo
+96,Gladly,28.3,Emerging,scaleup,retail-ecommerce,False,superbryn-2026-12,https://gladly.com,0,0,,0,,-2,gladly
+97,Glia,28.3,Emerging,scaleup,banking-credit-unions,False,superbryn-2026-12,https://glia.com,0,0,,0,,-2,glia
+98,Nabla,28.3,Emerging,scaleup,ambient-documentation,False,dealroom-2026,https://nabla.com,0,0,,0,,-2,nabla
+99,Omilia,27.8,Emerging,scaleup,enterprise-customer-service,False,superbryn-2026-12,https://omilia.com,0,0,67000000.0,0,,-2,omilia
+100,micro1,27.7,Emerging,startup,recruiting-screening,False,dealroom-2026,https://micro1.ai,0,0,100000000.0,4,,-2,micro1
+101,Cisco Webex,27.6,Emerging,bigtech,contact-centre-incumbents,False,superbryn-2026-12,https://webex.com,0,1,,0,,-36,cisco-webex
+102,Cekura,27.3,Emerging,startup,evaluation-observability,False,dealroom-2026,https://cekura.ai,0,0,2400000.0,82,,-17,cekura
+103,Eltropy,27.2,Emerging,scaleup,banking-credit-unions,False,superbryn-2026-12,https://eltropy.com,1,1,,0,,-4,eltropy
+104,DeepMark,26.9,Emerging,startup,horizontal-voice-agents,False,,https://www.deepmark.me,1,1,,0,,46,deepmark
+105,Rosie,26.9,Emerging,startup,home-services,True,dealroom-2026,https://heyrosie.com,0,0,,0,,-5,rosie
+106,Sameday AI,26.9,Emerging,startup,home-services,True,dealroom-2026,https://sameday.ai,0,0,,0,,-5,sameday-ai
+107,Entrata,26.7,Emerging,incumbent,real-estate,False,dealroom-2026,https://entrata.com,0,0,,0,,-5,entrata
+108,Haptik,26.6,Emerging,scaleup,india,False,dealroom-2026,https://haptik.ai,0,0,,0,,-5,haptik
+109,Backbase,26.2,Emerging,scaleup,banking-credit-unions,False,superbryn-2026-12,https://backbase.com,0,1,,0,,-4,backbase
+110,Dextr AI,26.1,Emerging,startup,legal-hospitality,False,superbryn-2026-12,,2,3,6700000.0,0,,52,dextr-ai
+111,FleetWorks,26.0,Emerging,startup,logistics-fleet,True,dealroom-2026,https://fleetworks.ai,0,0,17000000.0,0,,-5,fleetworks
+112,Karta AI,25.7,Emerging,startup,orchestration-runtime,False,,https://getkarta.ai,0,9,3422400.0,0,,0,karta-ai
+113,Sonant AI,25.2,Emerging,startup,insurance,True,dealroom-2026,https://sonant.ai,0,0,,0,,-6,sonant-ai
+114,Regal,25.0,Emerging,startup,enterprise-customer-service,False,superbryn-2026-12,https://regal.ai,0,0,,0,,-6,regal
+115,Roark,25.0,Emerging,startup,evaluation-observability,False,dealroom-2026,https://roark.ai,0,0,,0,,-6,roark
+116,Intercom,24.9,Emerging,scaleup,enterprise-customer-service,False,maintainers,https://intercom.com,0,1,,0,,-49,intercom
+117,Kustomer,24.9,Emerging,scaleup,retail-ecommerce,False,superbryn-2026-12,https://kustomer.com,0,0,,0,,-6,kustomer
+118,SpinSci,24.9,Emerging,scaleup,healthcare-front-office,False,superbryn-2026-12,https://spinsci.com,0,0,,0,,-6,spinsci
+119,Zeus,24.9,Emerging,startup,horizontal-voice-agents,False,,https://thunderphone.com/blog/introducing-zeus,0,1,,3,,-6,zeus
+120,Cyara,24.0,Emerging,scaleup,evaluation-observability,False,dealroom-2026,https://cyara.com,0,0,,0,,-6,cyara
+121,Salient,23.9,Emerging,startup,financial-collections,False,dealroom-2026;superbryn-2026-12,https://salient.com,0,0,,0,,-6,salient
+122,Hamming,23.3,Emerging,startup,evaluation-observability,False,dealroom-2026,https://hamming.ai,0,0,,0,,-6,hamming
+123,Zowie,23.3,Emerging,startup,enterprise-customer-service,False,superbryn-2026-12,https://zowie.ai,0,0,,0,,-6,zowie
+124,Tellia,22.7,Emerging,startup,horizontal-voice-agents,False,,https://tellia.com,0,1,5000000.0,0,,0,tellia
+125,Apriora,21.8,Emerging,startup,recruiting-screening,True,dealroom-2026,https://apriora.ai,0,0,,0,,-6,apriora
+126,11x,21.6,Emerging,startup,sales-enablement,False,dealroom-2026,https://11x.ai,0,0,,0,,-6,11x
+127,Alpharun,21.6,Emerging,startup,recruiting-screening,False,dealroom-2026,https://alpharun.com,0,0,,0,,-6,alpharun
+128,Arini,21.6,Emerging,startup,healthcare-front-office,False,dealroom-2026,https://arini.ai,0,0,,0,,-6,arini
+129,Assured,21.6,Watch,startup,insurance,False,superbryn-2026-12,https://www.assured.com,0,0,,0,,-6,assured
+130,Brooke.ai,21.6,Watch,startup,auto-dealerships,False,dealroom-2026,https://brooke.ai,0,0,,0,,-6,brooke-ai
+131,Consio,21.6,Watch,startup,retail-ecommerce,False,superbryn-2026-12,https://consio.ai,0,0,3300000.0,0,,-6,consio
+132,Dialzara,21.6,Watch,startup,home-services,False,dealroom-2026,https://dialzara.com,0,0,,0,,-6,dialzara
+133,Goodcall,21.6,Watch,startup,home-services,False,dealroom-2026,https://goodcall.com,0,0,,0,,-6,goodcall
+134,Insured.io,21.6,Watch,startup,insurance,False,superbryn-2026-12,https://insured.io,0,0,,0,,-6,insured-io
+135,Interface.ai,21.6,Watch,startup,banking-credit-unions,False,superbryn-2026-12,https://interface.ai,0,0,,0,,-6,interface-ai
+136,Numa,21.6,Watch,startup,auto-dealerships,False,dealroom-2026,https://numa.com,0,0,,0,,-6,numa
+137,Posh,21.6,Watch,startup,banking-credit-unions,False,superbryn-2026-12,https://posh.ai,0,0,,0,,-6,posh
+138,SYNQ3,21.6,Watch,startup,restaurants-qsr,False,dealroom-2026,https://synq3.com,0,0,,0,,-6,synq3
+139,Yuma.ai,21.6,Watch,startup,retail-ecommerce,False,superbryn-2026-12,https://yuma.ai,0,0,,0,,-5,yuma-ai
+140,Abridge,21.4,Watch,scaleup,ambient-documentation,False,dealroom-2026,https://abridge.com,0,0,,0,,-5,abridge
+141,HTS,21.4,Watch,scaleup,legal-hospitality,False,superbryn-2026-12,https://hopper.com,0,0,,0,,-4,hts
+142,Rezora IO,21.1,Watch,startup,home-services,False,,https://rezora.io/,0,0,,0,,-4,rezora-io
+143,Speko,21.1,Watch,startup,orchestration-runtime,False,,https://speko.com,0,0,,0,,-4,speko
+144,Brisvox,20.7,Watch,startup,horizontal-voice-agents,False,,https://brisvox.com,0,0,,2,,-4,brisvox
+145,Further AI,20.1,Watch,startup,insurance,True,dealroom-2026,https://furtherai.com,0,0,,0,,-4,further-ai
+146,antimattr,19.9,Watch,startup,horizontal-voice-agents,False,,https://www.antimattr.one/project-mnemosyne,0,1,,0,,-4,antimattr
+147,Caseflood.ai,19.9,Watch,startup,legal-hospitality,False,dealroom-2026,https://caseflood.ai,0,0,,0,,-4,caseflood-ai
+148,CollectWise,19.9,Watch,startup,financial-collections,False,dealroom-2026,https://collectwise.com,0,0,,0,,-4,collectwise
+149,Kea,19.9,Watch,startup,restaurants-qsr,False,dealroom-2026,https://kea.ai,0,0,,0,,-4,kea
+150,Marr Labs,19.9,Watch,startup,financial-collections,False,dealroom-2026,https://marrlabs.com,0,0,,0,,-4,marr-labs
+151,Netic AI,19.9,Watch,startup,home-services,False,dealroom-2026,https://netic.ai,0,0,,0,,10,netic-ai
+152,Simbie AI,19.9,Watch,startup,healthcare-front-office,False,dealroom-2026,https://simbie.ai,0,0,,0,,-5,simbie-ai
+153,Ada,19.7,Watch,scaleup,enterprise-customer-service,False,superbryn-2026-12,https://ada.cx,0,0,,0,,-5,ada
+154,Infinitus,19.7,Watch,scaleup,healthcare-revenue-cycle,False,dealroom-2026,https://infinitus.ai,0,0,,0,,-5,infinitus
+155,HelloPatient,19.0,Watch,startup,healthcare-front-office,False,superbryn-2026-12,https://hellopatient.com,0,0,,0,,-4,hellopatient
+156,Prepared,19.0,Watch,startup,government-emergency,False,dealroom-2026,https://prepared911.com,0,0,,0,,-4,prepared
+157,Prodigal,19.0,Watch,startup,financial-collections,False,superbryn-2026-12,https://prodigaltech.com,0,0,,0,,-4,prodigal
+158,Tennr,19.0,Watch,startup,healthcare-revenue-cycle,False,dealroom-2026,https://tennr.com,0,0,,0,,-4,tennr
+159,Terrakotta,19.0,Watch,startup,real-estate,False,dealroom-2026,https://terrakotta.ai,0,0,,0,,-4,terrakotta
+160,Aurelian,18.8,Watch,startup,government-emergency,True,dealroom-2026,https://aurelian.ai,0,0,14000000.0,0,,-4,aurelian
+161,Raven,18.6,Watch,startup,horizontal-voice-agents,False,,https://ravenphone.com,0,2,,0,,-4,raven
+162,Stella Automotive,18.2,Watch,startup,auto-dealerships,False,dealroom-2026,,0,0,22100000.0,0,,29,stella-automotive
+163,Artisan,18.1,Watch,startup,sales-enablement,False,dealroom-2026,https://artisan.co,0,0,,0,,-5,artisan
+164,Colleen.ai,18.1,Watch,startup,real-estate,False,dealroom-2026,https://colleen.ai,0,0,,0,,-5,colleen-ai
+165,Talking Computers,17.7,Watch,startup,horizontal-voice-agents,False,,https://talkingcomputers.ai,0,0,,0,,-5,talking-computers
+166,Outbound AI,16.9,Watch,startup,healthcare-revenue-cycle,False,dealroom-2026,https://www.outboundai.com,0,1,,0,,-48,outbound-ai
+167,Air,16.4,Watch,startup,sales-enablement,False,dealroom-2026,https://air.ai,0,0,,0,,-4,air
+168,Clarion,15.9,Watch,startup,healthcare-front-office,True,dealroom-2026,,0,0,,0,,-3,clarion
+169,Dealer PAM,15.9,Watch,startup,auto-dealerships,True,dealroom-2026,,0,0,,0,,-3,dealer-pam
+170,Toma,15.9,Watch,startup,auto-dealerships,True,dealroom-2026,,0,0,,0,,-3,toma
+171,Commbox,14.7,Watch,startup,enterprise-customer-service,False,superbryn-2026-12,https://commbox.io,0,0,,0,,-3,commbox
+172,Delfino AI,14.7,Watch,startup,healthcare-revenue-cycle,False,dealroom-2026,https://delfino.ai,0,0,,0,,-3,delfino-ai
+173,DigitalGenius,14.7,Watch,startup,retail-ecommerce,False,superbryn-2026-12,https://digitalgenius.com,0,0,,0,,-3,digitalgenius
+174,Host.AI,14.7,Watch,startup,legal-hospitality,False,dealroom-2026,https://host.ai,0,0,,0,,-3,host-ai
+175,OfOne,14.7,Watch,startup,restaurants-qsr,False,dealroom-2026,https://www.ofone.ai,0,0,,0,,-3,ofone
+176,Verloop.io,14.7,Watch,startup,india,False,dealroom-2026,https://verloop.io,0,0,,0,,-3,verloop-io
+177,careCycle,12.1,Watch,startup,patient-outreach,False,dealroom-2026,,0,1,,0,,-3,carecycle
+178,Code Four,9.5,Watch,startup,government-emergency,False,dealroom-2026,,0,0,,0,,-3,code-four
+179,D3x,9.5,Watch,startup,legal-hospitality,False,dealroom-2026,,0,0,,0,,-3,d3x
+180,DispatchAI,9.5,Watch,startup,government-emergency,False,dealroom-2026,,0,0,,0,,-3,dispatchai
+181,Flip,9.5,Watch,startup,enterprise-customer-service,False,superbryn-2026-12,,0,0,,0,,-3,flip
+182,Fuse,9.5,Watch,startup,healthcare-revenue-cycle,False,dealroom-2026,,0,0,,0,,-3,fuse
+183,HouseWhisperer,9.5,Watch,startup,real-estate,False,dealroom-2026,,0,0,,0,,-3,housewhisperer
+184,Hyper,9.5,Watch,startup,government-emergency,False,dealroom-2026,,0,0,,0,,-3,hyper
+185,Infer,9.5,Watch,startup,insurance,False,dealroom-2026,,0,0,,0,,-3,infer
+186,LoadPartner,9.5,Watch,startup,logistics-fleet,False,dealroom-2026,,0,0,,0,,-3,loadpartner
+187,MedicareVox,9.5,Watch,startup,insurance,False,dealroom-2026,,0,0,,0,,-3,medicarevox
+188,OMI,9.5,Watch,startup,patient-outreach,False,dealroom-2026,,0,0,,0,,-3,omi
+189,Pear,9.5,Watch,startup,patient-outreach,False,dealroom-2026,,0,0,,0,,-3,pear
+190,Play.AI,9.5,Watch,startup,text-to-speech,False,dealroom-2026,,0,0,,0,,-3,play-ai
+191,Qualifi,9.5,Watch,startup,recruiting-screening,False,dealroom-2026,,0,0,,0,,-3,qualifi
+192,Reservations,9.5,Watch,startup,legal-hospitality,False,superbryn-2026-12,,0,0,,0,,-3,reservations
+193,Sandra,9.5,Watch,startup,auto-dealerships,False,dealroom-2026,,0,0,,0,,-3,sandra
+194,StrideQ,9.5,Watch,startup,restaurants-qsr,False,dealroom-2026,,0,0,,0,,-2,strideq
+195,Veritus,9.5,Watch,startup,financial-collections,False,superbryn-2026-12,,0,0,,0,,-2,veritus
+196,Wayfaster,9.5,Watch,startup,recruiting-screening,False,dealroom-2026,,0,0,,0,,-2,wayfaster
+197,Legal27,7.9,Watch,startup,legal-hospitality,False,dealroom-2026,https://legal27.com,0,0,,0,,-2,legal27

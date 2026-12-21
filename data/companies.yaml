@@ -871,6 +871,17 @@
   hot: false
   maps: [dealroom-2026]
   added: '2026-12-12'
+- id: karta-ai
+  name: Karta AI
+  website: https://getkarta.ai
+  kind: startup
+  segments: [orchestration-runtime]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-21'
+  note: 'Auto-discovered (funding): Karta AI Raises $3 Million Seed Round Led by PeerCapital and Cedar Hill Capital
+    to Scale Inbound Voice AI for BFSI'
 - id: kea
   name: Kea
   website: https://kea.ai
@@ -1663,6 +1674,17 @@
   auto: true
   added: '2026-12-12'
   note: 'Auto-discovered (yc): Real-time interaction models for voice agents'
+- id: tellia
+  name: Tellia
+  website: https://tellia.com
+  kind: startup
+  segments: [horizontal-voice-agents]
+  hot: false
+  maps: []
+  auto: true
+  added: '2026-12-21'
+  note: 'Auto-discovered (funding): French AgTech startup Tellia raises €4.3 million to scale voice-enabled data
+    capture'
 - id: telnyx
   name: Telnyx
   website: https://telnyx.com

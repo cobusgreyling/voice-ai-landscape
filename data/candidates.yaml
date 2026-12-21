@@ -17,7 +17,7 @@
     link: https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHM1dGEyMzNJbm1IMEdZZUp0VUgyMXBOdEJXS0l1X3U3WktrVU8xZmxXUUw4LUtqaVlvN0tyZmJod0Nfd2JSQ05XTVRZdm9LNm81MVRDY1RaMHRNWVJTb2FibVFmNDdFcThFRUZ0elRHVl9HT2htWFN3M0tTZDR2ZmJmUjNqS3NWcVFBb2RzNE1RRWI0UUtNancwR2ZNVmdDdWc?oc=5
     date: '2026-12-09'
     title: Auravoce raises $800K seed from Sequoia for small-business voice AI
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.69
   segment_guess: horizontal-voice-agents
@@ -49,7 +49,7 @@
     date: '2026-12-11'
     title: Blynt raises €5.54 million with backing from Arthur Mensch to help companies build their own voice AI
       models
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.69
   segment_guess: horizontal-voice-agents
@@ -88,6 +88,30 @@
     voice_weak: 3
     name_on_page: true
     title: Button Computer
+- id: callback
+  name: Callback
+  website: https://trycallback.com
+  description: Audio-level chaos testing for voice AI agents
+  sources:
+  - type: launch-hn
+    url: https://news.ycombinator.com/item?id=50906706
+    date: '2026-12-15'
+    note: 1 points
+    yc: null
+  first_seen: '2026-12-21'
+  last_seen: '2026-12-21'
+  relevance: 0.84
+  confidence: 0.69
+  segment_guess: horizontal-voice-agents
+  web_verified: true
+  signals: [launch-hn]
+  kind: startup
+  probe:
+    reachable: true
+    voice_strong: 0
+    voice_weak: 4
+    name_on_page: true
+    title: Callback - Phone Call Management Software to delight your clients
 - id: hellobot
   name: Hellobot
   website: https://hellobot.com
@@ -134,7 +158,7 @@
     link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTHZSV2N2V09XNE1FdmIyUV9ockloaUxpSG1yWG5INUJjaFljYTJ4OEYyV0hONTRPNGhrSVNYdjI3TW85dFVFdTV4Ni14bUtvcmRRQ0lqRUxyTzNSbTFEUzlhaHoxMUYtd0dlMUlUN3l1QjJBR01PeElFN2habmlkZ3VDT3JrWWwtOG12V1VVOUtLTk85RG5PNXp3LWFzcnpHczhidkxZUXdYaDhWQ3VlZ1YzQ1kwZFIyREZHLVJDenFwQTBfWTFRZU1zOEVjMFh1NDFWYlh6Rnd1S0FLU1d1clhFX1JfVTVjZmFpaDRJR3g?oc=5
     date: '2026-10-26'
     title: Hunar.AI raises Rs 40 Cr in funding to expand conversational AI across frontline workforce operations
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.69
   segment_guess: horizontal-voice-agents
@@ -147,54 +171,6 @@
     voice_weak: 6
     name_on_page: true
     title: AI HRs for frontline workforce management | Hunar.ai
-- id: karta-ai
-  name: Karta AI
-  website: https://getkarta.ai
-  description: Karta AI Raises $3 Million Seed Round Led by PeerCapital and Cedar Hill Capital to Scale Inbound
-    Voice AI for BFSI
-  sources:
-  - type: funding
-    url: https://news.google.com/rss/articles/CBMiggFBVV95cUxQaEFxeTlBemwtZVdmdWVVUnNubllxcUx5b1FHclFBVmNMZWY0QkF3Y0JaTzQtdDhzSEE1Qk00VDBCMWtKM1d3Yks5LVdyRk9ydVVFV3BPNlRsZTBiaDFXd0JWWUNLTjB1WEdGeUVEOEFjYW9RektBY0liQXRaamwzRGJn?oc=5
-    date: '2026-10-26'
-    note: 'Elets BFSI: Karta AI Raises $3 Million Seed Round Led by PeerCapital and Cedar Hill Capital to Scale
-      Inbound Voice AI for '
-  - type: funding
-    url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNjhDcUNneXE3bG5PWUMtUElVOUdRajFqajRJaFhId3oyek93VmpUSzJOMktibWxzSmpJN2owOGRZSm5vdEJHRU15WVlXSmdwYm1fQ0JET2cyUVl2NldsOG05TzB2TV80Y3R4SmpZTE5JNjJRckd4OUtXMVlUZGt6UjItZndQeEFtdlZNQWNwdm5VZW9FN1g1SEhvM2o2clFRQ3ZuME9YanZtYWJtVHljZk1xeGUzZjJI?oc=5
-    date: '2026-10-25'
-    note: 'KARV Tech Insider: Karta AI Raises $3M Seed Funding for Voice AI'
-  - type: funding
-    url: https://news.google.com/rss/articles/CBMijgFBVV95cUxPRDdMRXdub1h4dzEzN3JKZEV2YWRFdWtXMjVFY0p1Y2hnT0RCeWZSTlhnYUc1ZkV3X09DeFRMLUotSzRTU2Y2T2JKeW1xV2JyTDMycjU5RFpFSEdjbWZRdWFIak9JdnBsbV9IVXNTZXc5dDNlMndVdnItVDRvMVpPdk5BcWJENGRGdjFteldB0gGTAUFVX3lxTE0tMWlLN1ZqbnNNNVBPcnV0QmFQV0ZiRDNueVNMZm16VVI4MG5jMjB1T3h2WnpGU2ZzXzhTNDZoTF9NRHJoVmxuS3IwaV9CSEV4VDQzcTVMYzJwWDFkN1I2NGZVT045X3AtRDZnbC1kLXY2VjB1LTJOZWszSm1Ed1VYajY0V2NCUWg4YjF3RnY2WVViUQ?oc=5
-    date: '2026-10-22'
-    note: 'Tech Observer Magazine: Karta AI raises $3 million for voice AI platform targeting banks'
-  - type: funding
-    url: https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzhGTEJhUzNPanJnaEtHV0cydTBDUUxHRDJBWVlLTWQzYTgwZ2d4MU9CZE8tdXNKNGY2cWEzMFRwOUxtVUdSUjVvZVY2M01BS3JFNU94ZlppUW5RMm1IdjV1d21lbTRobWN6Z1ZzMlJvSnNpRGZ4ckdNNkVkVi1xZnRrWmpxN0pibVd2dm82LVYzUmdXRlhBR3FuWVBzVWlYbjlz?oc=5
-    date: '2026-10-22'
-    note: 'Open Magazine: Karta AI Raises $3 Million: Can Voice AI Fix India’s Bank Helplines?'
-  - type: funding
-    url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbG5pcnJ0b2VJOGVLRGc3Rk9IUHN3UWF5LXRSNktWWGxWak1HXzlCaFhnY0h2NmNSZUJCOHl5UU9tOFFKT3B6SWhIajdGNWJPMWpGc040NEJqaW9ZUWkxNlRaYTNBRV8tdDFHQ0tTTUdYOGlBVDhpXy1qRWFxTDBQUXlLOXlLV2ZYUGNTeHhuNEhlc3E2OUtKLTRYOW1zb3ZxTThxX3hlWXlTUEE5VC1pTmtGWVRzNlVpdTBKZHNHV2lhb2ZESUJlTzNIdEZXdm9Sd1MyWG9R0gHWAUFVX3lxTE1sbmlycnRvZUk4ZUtEZzdGT0hQc3dRYXktdFI2S1ZYbFZqTUdfOUJoWGdjSHY2Y1JlQkI4eXlRT204UUpPcHpJaEhqN0Y1Yk8xakZzTjQ0Qmppb1lRaTE2VFphM0FFXy10MUdDS1NNR1g4aUFUOGlfLWpFYXFMMFBReUs5eUtXZlhQY1N4eG40SGVzcTY5S0otNFg5bXNvdnFNOHFfeGVZeVNQQTlULWlOa0ZZVHM2VWl1MEpkc0dXaWFvZkRJQmVPM0h0Rld2b1J3UzJYb1E?oc=5
-    date: '2026-10-22'
-    note: 'Indian Startup News: Voice AI startup Karta AI raises $3 million in seed funding led by PeerCapital and
-      Cedar Hill'
-  first_seen: '2026-12-12'
-  funding:
-    amount_usd: 3000000.0
-    round: null
-    link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPRDdMRXdub1h4dzEzN3JKZEV2YWRFdWtXMjVFY0p1Y2hnT0RCeWZSTlhnYUc1ZkV3X09DeFRMLUotSzRTU2Y2T2JKeW1xV2JyTDMycjU5RFpFSEdjbWZRdWFIak9JdnBsbV9IVXNTZXc5dDNlMndVdnItVDRvMVpPdk5BcWJENGRGdjFteldB0gGTAUFVX3lxTE0tMWlLN1ZqbnNNNVBPcnV0QmFQV0ZiRDNueVNMZm16VVI4MG5jMjB1T3h2WnpGU2ZzXzhTNDZoTF9NRHJoVmxuS3IwaV9CSEV4VDQzcTVMYzJwWDFkN1I2NGZVT045X3AtRDZnbC1kLXY2VjB1LTJOZWszSm1Ed1VYajY0V2NCUWg4YjF3RnY2WVViUQ?oc=5
-    date: '2026-10-22'
-    title: Karta AI raises $3 million for voice AI platform targeting banks
-  last_seen: '2026-12-14'
-  relevance: 0.72
-  confidence: 0.69
-  segment_guess: orchestration-runtime
-  web_verified: true
-  signals: [funding]
-  kind: startup
-  probe:
-    reachable: true
-    voice_strong: 1
-    voice_weak: 3
-    name_on_page: true
-    title: AI agents for customer conversations
 - id: krosai
   name: KrosAI
   website: https://krosai.com
@@ -260,7 +236,7 @@
     link: https://news.google.com/rss/articles/CBMiigFBVV95cUxPdFFmdS1QdzFQZHlxTTJsT3QyNldGejJmNGx5Vi1HcVlwZ1J1ZW5SZTlLaGhmZW9SaDNkdk9MTDlXS0RIWS1PWWg1THVtVmExc3NacjgwNjVHZWNadnhFemhvakU3RTNzS1pncFNReExSNVl1V0ZYQTVveC1hS1YwUm80UUNVaU42QUE?oc=5
     date: '2026-09-07'
     title: Navana.ai Raises ₹40 Cr To Scale Voice AI Platform
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.69
   segment_guess: orchestration-runtime
@@ -289,7 +265,7 @@
     link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNejMtNEx6ZmhQc2Nyb1BpRHJLU0phYWM3M0xGS2VRUFlCLUg1UXhiN2NuMmVCaDg1ZFkwQnh2V0dBcWVqTmhoVHZhcEFyVFlVTFFBTE10c2JRWlU0RFVic0N6LWs3ZUVpZFA2a3dFY3BWWnUxejhPT0xmQ3d0WEtSR2pYNnpBeUVudE9ZeFZCOWNoUmVKT1pBblJxb04tQnFIaUFFSXZ3SDNJQQ?oc=5
     date: '2026-11-25'
     title: Permut raises €3M to turn conversational AI into a revenue driver for brands
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.69
   segment_guess: horizontal-voice-agents
@@ -305,8 +281,12 @@
 - id: presto
   name: Presto
   website: https://presto.com
-  description: Presto Raises $10 Million to Accelerate Voice AI Leadership
+  description: Presto Raises $10 Million To Expand Voice AI For Restaurant Drive-Thrus
   sources:
+  - type: funding
+    url: https://news.google.com/rss/articles/CBMilAFBVV95cUxQRURsbFhUZG1maGpGYk44bjJhSVlIYThFTENRa1lRRmw5bGxLZW8wejFkQlNjTzFTU3NiSHhzWk1ZaHlMVy1RY0JhVXJsSk96OUlsd1pRQ2lzSHJ0ajBfYWRQUThKMDhPQXRRS01mQ3MyMUd6emxiSU5tWUJLTkpLSngtWjQ0VFY2eVVGQlQ1Q3dsbHVv0gGaAUFVX3lxTE5PODNtRFdOeXJETlNGbXJJVzlrSGRzLVhEcEtkNEZKZXNOSkNRVFhVYUdpd19pU1p0N3o1bHE2bGlTelZHVElNRVFhc2ZkTm5wNkZjVGtxcVFZbVA2aFNXMkQ1MHVCeXVwVVFVakhrLWhvOVM2UGM4X3hqM2J5cmV3VG9ydXhzMnlRY2hzNllWZjdlTHRlZmVPb3c?oc=5
+    date: '2026-10-04'
+    note: 'Pulse 2.0: Presto Raises $10 Million To Expand Voice AI For Restaurant Drive-Thrus'
   - type: funding
     url: https://news.google.com/rss/articles/CBMioAFBVV95cUxOdmxSUEcyLUF2eW01QmVnTW15aUdiNm4tM1pLanYzZDdMVmxDSDFueFR4NzhzQU1tNUtkaFdYLTBpT0hHc1A5QjVMWmZYUVRXbmpPZHBpa3pMU0owQ1hrUDBXaTRJSDR6N29ramNsaGg0d3VPR1hBVWwzSTB3RmdmUmk3TlpKZVo2eURNcjVsT2Q1MHV0am9hbTFQcUN6WlRq?oc=5
     date: '2026-09-28'
@@ -318,10 +298,10 @@
     link: https://news.google.com/rss/articles/CBMioAFBVV95cUxOdmxSUEcyLUF2eW01QmVnTW15aUdiNm4tM1pLanYzZDdMVmxDSDFueFR4NzhzQU1tNUtkaFdYLTBpT0hHc1A5QjVMWmZYUVRXbmpPZHBpa3pMU0owQ1hrUDBXaTRJSDR6N29ramNsaGg0d3VPR1hBVWwzSTB3RmdmUmk3TlpKZVo2eURNcjVsT2Q1MHV0am9hbTFQcUN6WlRq?oc=5
     date: '2026-09-28'
     title: Presto Raises $10 Million to Accelerate Voice AI Leadership
-  last_seen: '2026-12-12'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.69
-  segment_guess: horizontal-voice-agents
+  segment_guess: restaurants-qsr
   web_verified: true
   signals: [funding]
   kind: startup
@@ -331,23 +311,23 @@
     voice_weak: 1
     name_on_page: true
     title: Presto | A.I.-driven automation for drive-thru restaurants
-- id: tellia
-  name: Tellia
-  website: https://tellia.com
-  description: French AgTech startup Tellia raises €4.3 million to scale voice-enabled data capture
+- id: vaani-ai
+  name: Vaani AI
+  website: https://vaani.dev
+  description: Vaani AI Raises $1 Million From Bajaj Finance To Develop Voice AI Infrastructure
   sources:
   - type: funding
-    url: https://news.google.com/rss/articles/CBMivgFBVV95cUxQODY5cFBQLWNHZENURldzSlF2cUoyN1luM01fR3UxcllfbWVNX2pnWHZoSElIZWJPQWQxYkN1QjJXWWtSamNmb292V19URk9ya3dFZGkxQ3dUMU9iLUZub1Vvd2ZUUHBjWnBfSTNLMlZnWnNuVWVvT3AwTmNoMzRVVVotUDdPaWNYSHhQTmVRNVZheDJ0MUVGVzg1MWpJTHFUaGNleHRQNHZUU2h6TmFwbEgtT3RVRWx4RkZLZkN3?oc=5
-    date: '2026-09-08'
-    note: 'EU-Startups: French AgTech startup Tellia raises €4.3 million to scale voice-enabled data capture'
-  first_seen: '2026-12-12'
+    url: https://news.google.com/rss/articles/CBMirwFBVV95cUxOaWVJblV1OW04YmdiajcyTV9LdXN0WDlWZmR2cXFhOElURjFwRWU4MjdTa3ZWalpLazVReE8yOE9IelVwaUNDU0NValk5WnhqcUdnc0dxU3A0am1yV3c2TkFTUmxTdEtYYWFCWTltbUxqcU1wTng4MjA5WExJZkpFN2lYRzZwNUVLa0t0Q0lrTzhzMDZxVjc1enlFMGg3YTJ5N3NHblpLY3FrbGRJNzdN0gGvAUFVX3lxTE5pZUluVXU5bThiZ2JqNzJNX0t1c3RYOVZmZHZxcWE4SVRGMXBFZTgyN1NrdlZqWktrNVF4TzI4T0h6VXBpQ0NTQ1VqWTlaeGpxR2dzR3FTcDRqbXJXdzZOQVNSbFN0S1hhYUJZOW1tTGpxTXBOeDgyMDlYTElmSkU3aVhHNnA1RUtrS3RDSWtPOHMwNnFWNzV6eUUwaDdhMnk3c0duWktjcWtsZEk3N00?oc=5
+    date: '2026-12-15'
+    note: 'CIOL: Vaani AI Raises $1 Million From Bajaj Finance To Develop Voice AI Infrastructure'
+  first_seen: '2026-12-21'
   funding:
-    amount_usd: 4644000.0
+    amount_usd: 1000000.0
     round: null
-    link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQODY5cFBQLWNHZENURldzSlF2cUoyN1luM01fR3UxcllfbWVNX2pnWHZoSElIZWJPQWQxYkN1QjJXWWtSamNmb292V19URk9ya3dFZGkxQ3dUMU9iLUZub1Vvd2ZUUHBjWnBfSTNLMlZnWnNuVWVvT3AwTmNoMzRVVVotUDdPaWNYSHhQTmVRNVZheDJ0MUVGVzg1MWpJTHFUaGNleHRQNHZUU2h6TmFwbEgtT3RVRWx4RkZLZkN3?oc=5
-    date: '2026-09-08'
-    title: French AgTech startup Tellia raises €4.3 million to scale voice-enabled data capture
-  last_seen: '2026-12-14'
+    link: https://news.google.com/rss/articles/CBMirwFBVV95cUxOaWVJblV1OW04YmdiajcyTV9LdXN0WDlWZmR2cXFhOElURjFwRWU4MjdTa3ZWalpLazVReE8yOE9IelVwaUNDU0NValk5WnhqcUdnc0dxU3A0am1yV3c2TkFTUmxTdEtYYWFCWTltbUxqcU1wTng4MjA5WExJZkpFN2lYRzZwNUVLa0t0Q0lrTzhzMDZxVjc1enlFMGg3YTJ5N3NHblpLY3FrbGRJNzdN0gGvAUFVX3lxTE5pZUluVXU5bThiZ2JqNzJNX0t1c3RYOVZmZHZxcWE4SVRGMXBFZTgyN1NrdlZqWktrNVF4TzI4T0h6VXBpQ0NTQ1VqWTlaeGpxR2dzR3FTcDRqbXJXdzZOQVNSbFN0S1hhYUJZOW1tTGpxTXBOeDgyMDlYTElmSkU3aVhHNnA1RUtrS3RDSWtPOHMwNnFWNzV6eUUwaDdhMnk3c0duWktjcWtsZEk3N00?oc=5
+    date: '2026-12-15'
+    title: Vaani AI Raises $1 Million From Bajaj Finance To Develop Voice AI Infrastructure
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.69
   segment_guess: horizontal-voice-agents
@@ -356,10 +336,10 @@
   kind: startup
   probe:
     reachable: true
-    voice_strong: 2
-    voice_weak: 4
+    voice_strong: 5
+    voice_weak: 6
     name_on_page: true
-    title: Tellia - Your Voice AI Assistant for the field
+    title: Vaani Voice — Voice AI for real conversations
 - id: wippi
   name: Wippi
   website: https://wippi.com
@@ -403,7 +383,7 @@
     stars: 793
   first_seen: '2026-12-12'
   github: fluxions-ai
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 1.0
   confidence: 0.67
   segment_guess: text-to-speech
@@ -429,7 +409,7 @@
     stars: 512
   first_seen: '2026-12-12'
   github: izwi-ai
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 1.0
   confidence: 0.67
   segment_guess: text-to-speech
@@ -455,7 +435,7 @@
     stars: 768
   first_seen: '2026-12-12'
   github: rapidaai
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 1.0
   confidence: 0.67
   segment_guess: horizontal-voice-agents
@@ -489,7 +469,7 @@
     link: https://news.google.com/rss/articles/CBMipAFBVV95cUxNTnh1WUhwN1NWVmFWaWU1SXhuLWRwckdFUG1SS1JlODF6NkZZVGEzRVpHX3FRQVZUVjVUQ0ZfTDVvaFFrS1Y4Mm5wTE5qd0RCRE41a2puaS1ZOERHNjZIMld5QXJVbHZFQ1hYM21oWGNzVTJKcjlPSkFfanhfOVg2Mnl0dkhfQUw4U1RtNHFienYzOHBkS1d1TVZ6YVlVa3QycFg2OA?oc=5
     date: '2026-10-01'
     title: Deepslate raises $8.8M seed to build a speech-to-speech AI model in Europe
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 1.0
   confidence: 0.65
   segment_guess: orchestration-runtime
@@ -510,6 +490,10 @@
     date: '2026-11-09'
     note: 'Beinsure: Guava raises $12.5 mn in seed funding to expand enterprise voice AI agents'
   - type: funding
+    url: https://news.google.com/rss/articles/CBMijgFBVV95cUxOSFRvOVJIU3hTVWVhMHQ5NW1RM1g1ZTdxblg2VUVhTTdrNktzb1JUcDhVUzdGekFzWTE3V2JiQmludHViUjRSUnQ3SFBtVmJxX0tvSkVaSEZrTnh5Qzc5UG84U1ViaTczVHUwZkFWY0llZzFsMEFlUE5fM2pvQXpJcnB2N3dLU0NuVnpBZDVn?oc=5
+    date: '2026-11-06'
+    note: 'FinTech Global: Guava secures $12.5m for high-stakes voice AI calls'
+  - type: funding
     url: https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFlkYmY5NnZ3ZHFvMHdxem0wS1lYSzA1eWY2Y3J1VENlRGtURnRnc0VqQU1VSUtmaHBpdnlaQ1NBNk1tSHd4ak9jcEw0NzU3XzM3SkRnbm5hOHp0RVpxcHpyUWFxN3dNRnFfS2dELUVKQTV1SXBQbGxtTlZVc1F2WlJWd3VkRHdOZkJOQnpZSjF2eW1sLVE?oc=5
     date: '2026-11-03'
     note: 'Axios: Exclusive: AI voice startup Guava raises $12.5M'
@@ -521,10 +505,6 @@
     url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkt6NVlQc29xS0k3WmhMQ1h0aXh2SmtjU2VfaHVJMUhTZkVxQ2hOVWI4RlJtZzJiYXlDWUVlcmdNamI0bmh1SmRBbVpzaHNuV3c3Mkg1bE1LczRZaG55TzRCZVMzdFgtNUVrWXlueGtvNjVaanRVMkJvNVRJMXJ0VV9tZ201Q2Z4aXpCQmJyUXRUY0xDbGJXRWlhTk0zWlpuN0NrU25DSzNrY196bHFkMVBUa3dFbjllSUZLYlQ1MWJkTnZsekxxbA?oc=5
     date: '2026-11-03'
     note: 'Business Wire: Guava Lands $12.5 Million to Tackle Voice AI’s Real-world Growing Pains'
-  - type: funding
-    url: https://news.google.com/rss/articles/CBMioAFBVV95cUxOdElsNzQ4RWhzUWlwSVM2OEw0SlFxbEVGZG1nM290c3BqQzBJT3JCM2RjYXBNZy1aRkhhX2hUdkRqME1UZlE0c3BXLUFMd0pkZ19XTzJ3QW5HWDdzS2RNNGJPaWU2SXNCU09mZkNYeDB5NkJLMzlCQzhtbGxaWC0zZGNKQUMtaF9aM1ZvMjl5Nm14SnFfU25yRlpKTFBkeExX?oc=5
-    date: '2026-11-03'
-    note: 'Dealroom: Guava raises $12.5M seed to build developer tools for voice agents'
   first_seen: '2026-12-12'
   funding:
     amount_usd: 12500000.0
@@ -532,7 +512,7 @@
     link: https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFlkYmY5NnZ3ZHFvMHdxem0wS1lYSzA1eWY2Y3J1VENlRGtURnRnc0VqQU1VSUtmaHBpdnlaQ1NBNk1tSHd4ak9jcEw0NzU3XzM3SkRnbm5hOHp0RVpxcHpyUWFxN3dNRnFfS2dELUVKQTV1SXBQbGxtTlZVc1F2WlJWd3VkRHdOZkJOQnpZSjF2eW1sLVE?oc=5
     date: '2026-11-03'
     title: 'Exclusive: AI voice startup Guava raises $12.5M'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 1.0
   confidence: 0.65
   segment_guess: horizontal-voice-agents
@@ -581,7 +561,7 @@
     stars: 852
   first_seen: '2026-12-12'
   github: bolna-ai
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.84
   confidence: 0.61
   segment_guess: horizontal-voice-agents
@@ -605,7 +585,7 @@
     note: 3 points
     yc: null
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 1.0
   confidence: 0.6
   segment_guess: horizontal-voice-agents
@@ -625,7 +605,7 @@
     stars: 6393
   first_seen: '2026-12-12'
   github: dograh-hq
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 1.0
   confidence: 0.57
   segment_guess: orchestration-runtime
@@ -651,7 +631,7 @@
     stars: 150
   first_seen: '2026-12-14'
   github: gojargo
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 1.0
   confidence: 0.57
   segment_guess: speech-to-speech
@@ -679,7 +659,7 @@
     stars: 801
   first_seen: '2026-12-12'
   github: zavora-ai
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 1.0
   confidence: 0.57
   segment_guess: horizontal-voice-agents
@@ -706,7 +686,7 @@
     stars: 8241
   first_seen: '2026-12-12'
   github: GetStream
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.56
   segment_guess: horizontal-voice-agents
@@ -716,7 +696,7 @@
   probe:
     reachable: true
     voice_strong: 5
-    voice_weak: 5
+    voice_weak: 6
     name_on_page: true
     title: AI Agent Platform for Text & Voice | Stream AgentsStream
 - id: miuda-ai
@@ -731,7 +711,7 @@
     stars: 204
   first_seen: '2026-12-12'
   github: miuda-ai
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.56
   segment_guess: telephony-transport
@@ -757,7 +737,7 @@
     stars: 255
   first_seen: '2026-12-12'
   github: streamcoreai
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 1.0
   confidence: 0.52
   segment_guess: text-to-speech
@@ -781,7 +761,7 @@
     note: 'Startup Pedia: BLR startup launches BiancaLabs - no-code AI voice agent that talks like humans & deploys
       in minutes'
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 1.0
   confidence: 0.5
   segment_guess: horizontal-voice-agents
@@ -799,7 +779,7 @@
     note: 2 points
     yc: null
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.49
   segment_guess: horizontal-voice-agents
@@ -817,7 +797,7 @@
     note: 4 points
     yc: null
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.49
   segment_guess: horizontal-voice-agents
@@ -835,7 +815,7 @@
     note: 1 points
     yc: null
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.49
   segment_guess: audio-turn-detection
@@ -853,7 +833,7 @@
     note: 2 points
     yc: null
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.49
   segment_guess: horizontal-voice-agents
@@ -871,7 +851,7 @@
     note: 1 points
     yc: null
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.49
   segment_guess: horizontal-voice-agents
@@ -889,13 +869,37 @@
     note: 2 points
     yc: null
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.49
   segment_guess: horizontal-voice-agents
   web_verified: false
   signals: [launch-hn]
   kind: startup
+- id: niblings
+  name: Niblings
+  website: https://bloodynora.ai/
+  description: a voice AI agent like Muse Charm, running on a $29 puck
+  sources:
+  - type: launch-hn
+    url: https://news.ycombinator.com/item?id=50957440
+    date: '2026-12-18'
+    note: 1 points
+    yc: null
+  first_seen: '2026-12-21'
+  last_seen: '2026-12-21'
+  relevance: 0.72
+  confidence: 0.49
+  segment_guess: horizontal-voice-agents
+  web_verified: false
+  signals: [launch-hn]
+  kind: startup
+  probe:
+    reachable: true
+    voice_strong: 0
+    voice_weak: 2
+    name_on_page: true
+    title: 'Bloody Nora: a $29 puck that calls an AI and draws for you'
 - id: open
   name: Open
   website: ''
@@ -907,7 +911,7 @@
     note: 16 points
     yc: null
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.49
   segment_guess: horizontal-voice-agents
@@ -925,7 +929,7 @@
     note: 11 points
     yc: null
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.49
   segment_guess: audio-turn-detection
@@ -949,7 +953,7 @@
     note: 3 points
     yc: null
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.49
   segment_guess: horizontal-voice-agents
@@ -967,7 +971,7 @@
     note: 1 points
     yc: null
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.49
   segment_guess: horizontal-voice-agents
@@ -986,7 +990,7 @@
     stars: 493
   first_seen: '2026-12-12'
   github: allgpt-co
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.46
   segment_guess: horizontal-voice-agents
@@ -1037,7 +1041,7 @@
     note: 'PR Newswire: Voice AI Startup ThunderPhone Launches v3 Architecture and Zeus, an Agentic Harness for
       Phone Agents'
   first_seen: '2026-12-12'
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.84
   confidence: 0.44
   segment_guess: horizontal-voice-agents
@@ -1056,7 +1060,7 @@
     stars: 168
   first_seen: '2026-12-12'
   github: gradium-ai
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
   relevance: 0.72
   confidence: 0.41
   segment_guess: horizontal-voice-agents
@@ -1095,6 +1099,10 @@
   description: Voice-based human verification startup Helix raises ¥990 million; Siri co-founder joins as advisor
   sources:
   - type: funding
+    url: https://news.google.com/rss/articles/CBMivwFBVV95cUxPUTMzS2k0MU45d3NNTHdHMjZJWi1XVnJEZVdWUnlibTh4TzRDOElwWlZNSVJzUktRa05ZSzhBUDAtSTBDOHlCaDdjeUNtbFMtNDdsNHJ4YjhxNWw5N1MzN2czZW1sa3FUT1diRnB5Q3FlWFk0bWJwZlViQmljZ2JqV2wwRGlLR01RdXZxOVdpcHl3QTFPOE12NHJEeFhvblZjWEhINUZhVk13dUJiazZqNnFuaU94cVZOX0I5eGQtVQ?oc=5
+    date: '2026-11-12'
+    note: 'Biometric Update: Voice biometrics startup Helix raises $6.2M to distinguish adults from bots, children'
+  - type: funding
     url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnVSRFgybkpYb3prWG9USU5ZMlRqNTk3VURwd3R4WUwtWDlrbXU2NEdHcE9GYl82eUpYb1VEcHhndGtLajNDWGpfNUU5SFRkSURnTVFvVDNiSFdCVWdjNDczZXhOM1VKel93cy0tMHphSkZjc05yaFBOc0FCQVV2LTE4c3pRdHJs?oc=5
     date: '2026-11-11'
     note: 'Unite.AI: Helix Raises $6.2M Pre-Seed for On-Device Voice Verification'
@@ -1110,7 +1118,34 @@
     link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnVSRFgybkpYb3prWG9USU5ZMlRqNTk3VURwd3R4WUwtWDlrbXU2NEdHcE9GYl82eUpYb1VEcHhndGtLajNDWGpfNUU5SFRkSURnTVFvVDNiSFdCVWdjNDczZXhOM1VKel93cy0tMHphSkZjc05yaFBOc0FCQVV2LTE4c3pRdHJs?oc=5
     date: '2026-11-11'
     title: Helix Raises $6.2M Pre-Seed for On-Device Voice Verification
-  last_seen: '2026-12-14'
+  last_seen: '2026-12-21'
+  relevance: 0.12
+  confidence: 0.4
+  segment_guess: null
+  web_verified: false
+  signals: [funding, news]
+  kind: startup
+- id: tacit
+  name: Tacit
+  website: ''
+  description: Tacit Raises $93.5M From Samsung NEXT, Arm and Qualcomm for Silent-Speech Headphones
+  sources:
+  - type: news
+    url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaE1xUC1hWUxHSEhDNGwzOG5RRmZNZGx3N0pLelN1Um1zelVRaXBKT1ljZzFza05KUXZDbHk2RlB3SUZVQlRMYks3a0xMWWVKUXhLZlFza2lGRFJHU1NmYzQ4RnNlalpRY2hzbFNsUjMzMjVVbHZpNnJhQ0FicTBjR0p6TFhkcG9a?oc=5
+    date: '2026-12-01'
+    note: 'Unite.AI: Tacit Unveils Silent-Speech Headphones for Private AI Input'
+  - type: funding
+    url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IbEVHdnhnd0V6YWdFblh6WmpDT0dXdTBXUTFXTEY3cW9MLWtROVo0OTM2UjVMM2t3UHVNZTh2OXR3elhIb2dTRk1vdG1zaFQ1Wl9J?oc=5
+    date: '2026-12-01'
+    note: 'Wowtale: Tacit Raises $93.5M From Samsung NEXT, Arm and Qualcomm for Silent-Speech Headphones'
+  first_seen: '2026-12-21'
+  last_seen: '2026-12-21'
+  funding:
+    amount_usd: 93500000.0
+    round: null
+    link: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IbEVHdnhnd0V6YWdFblh6WmpDT0dXdTBXUTFXTEY3cW9MLWtROVo0OTM2UjVMM2t3UHVNZTh2OXR3elhIb2dTRk1vdG1zaFQ1Wl9J?oc=5
+    date: '2026-12-01'
+    title: Tacit Raises $93.5M From Samsung NEXT, Arm and Qualcomm for Silent-Speech Headphones
   relevance: 0.12
   confidence: 0.4
   segment_guess: null
